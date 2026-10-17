@@ -81,7 +81,7 @@ secret: "PHtCDd9XcDmNnQxEPhLi4MXNqiGNqHVy" # WARNING: every time when this file 
 # routing-mark: 6666
 
 # experimental:
-#   ignore-resolve-fail: true # 忽略 DNS 解析失败，默认值为true
+#   ignore-resolve-fail: true # 忽略 DNS 解析失败, 默认值为true
 
 # Static hosts for DNS server and connection establishment (like /etc/hosts)
 #
@@ -96,12 +96,12 @@ secret: "PHtCDd9XcDmNnQxEPhLi4MXNqiGNqHVy" # WARNING: every time when this file 
 
 hosts:
   'localhost': 127.0.0.1
-  'router.asus.com': 10.0.0.1
+  # 'router.asus.com': 10.0.0.1
   'time.android.com': 203.107.6.88
   'ipv6.msftconnecttest.com': '2a01:111:2003::52'
   'www.msftconnecttest.com': 13.107.4.52
   'cloudflare-dns.com': 1.0.0.1
-  'dns.alidns.com': 233.5.5.5
+  'dns.alidns.com': 223.5.5.5
   'doh.pub': 119.29.29.29
   'dns.google': 8.8.8.8
  # qqmail
@@ -126,12 +126,12 @@ dns: # DNS server settings
 
  # dns fake-ip
   enable: true
-  listen: 0.0.0.0:53
+  # listen: 0.0.0.0:53
   ipv6: false # when false, response to AAAA questions will be empty
 
   # These nameservers are used to resolve the DNS nameserver hostnames below.
   default-nameserver: # Specify IP addresses only
-    - 233.5.5.5
+    - 223.5.5.5
     - 119.29.29.29
 
   # Supports UDP, TCP, DoT, DoH, DoQ. You can specify the port to connect to.
@@ -143,8 +143,15 @@ dns: # DNS server settings
     # - 210.21.196.6
     # - 221.179.38.7
     # - 202.96.128.86
-    - 233.5.5.5
+    - 223.5.5.5
     - 119.29.29.29
+
+  # nameserver-policy: # 指定域名查询的解析服务器, 可使用 geosite, 优先于 nameserver/fallback 查询
+  #   # "geosite:anthropic,google-deepmind,openai": 
+  #   "geosite:google-deepmind": 
+  #     - https://dns.google/dns-query
+  #     - tcp://8.8.8.8
+
 
 
   # # <!-------------------------
@@ -152,7 +159,7 @@ dns: # DNS server settings
   # fallback: 
   #   # When `fallback` is present, the DNS server will send concurrent requests to the servers in this section along with servers in `nameservers`.
   #   # The answers from fallback servers are used when the GEOIP country is not `CN`.
-  #   # 后备域名解析服务器，一般情况下使用境外 DNS, 保证结果可信，配置 fallback后默认启用 fallback-filter,geoip-code为 cn
+  #   # 后备域名解析服务器, 一般情况下使用境外 DNS, 保证结果可信, 配置 fallback后默认启用 fallback-filter,geoip-code为 cn
 
   #   # dns example (test)
   #   - https://dns.csaonline.de/dns-query
@@ -168,13 +175,13 @@ dns: # DNS server settings
   #   - https://223.5.5.5/dns-query
   #   - 1.0.0.1
   #   # - 119.29.29.29
-  #   # - 233.5.5.5
+  #   # - 223.5.5.5
   #   - tls://223.5.5.5:853
 
   # # import dns redir-host settings
   # fallback-filter:
   #   # If IP addresses resolved with servers in `nameservers` are in the specified subnets below, they are considered invalid and results from `fallback` servers are used instead.
-  #   # 后备域名解析服务器筛选，满足条件的将使用 fallback结果或只使用 fallback解析
+  #   # 后备域名解析服务器筛选, 满足条件的将使用 fallback结果或只使用 fallback解析
 
   #   geoip: true # 是否启用 geoip 判断
   #     # `nameserver` is used to resolve IP address: 
@@ -190,23 +197,23 @@ dns: # DNS server settings
   #     # This is a countermeasure against DNS pollution attacks.
 
   #   geoip-code: CN 
-  #     # 可选值为 国家缩写，默认值为 CN
+  #     # 可选值为 国家缩写, 默认值为 CN
   #     # 除了 geoip-code 配置的国家 IP, 其他的 IP 结果会被视为污染
-  #     # geoip-code 配置的国家的结果会直接采用，否则将采用 fallback结果
-  #     # 即，当 nameserver 域名的 IP 查询 geoip 库为 CN 时，不使用 fallback 中的 DNS 查询结果
+  #     # geoip-code 配置的国家的结果会直接采用, 否则将采用 fallback结果
+  #     # 即, 当 nameserver 域名的 IP 查询 geoip 库为 CN 时, 不使用 fallback 中的 DNS 查询结果
 
   #   # geosite:
   #     # 可选值为对于的 geosite 内包含的集合
-  #     # geosite 列表的内容被视为已污染，匹配到 geosite 的域名，将只使用 fallback解析，不去使用 nameserver
+  #     # geosite 列表的内容被视为已污染, 匹配到 geosite 的域名, 将只使用 fallback解析, 不去使用 nameserver
   #     # - gfw
 
   #   ipcidr: # 如果不匹配 ipcidr 则使用 nameservers 中的结果
   #     # 书写内容为 IP/掩码
-  #     # 这些网段的结果会被视为污染，nameserver解析出这些结果时将会采用 fallback的解析结果
+  #     # 这些网段的结果会被视为污染, nameserver解析出这些结果时将会采用 fallback的解析结果
   #     - 240.0.0.0/4
 
   #   domain:
-  #     # 这些网段的结果会被视为污染，nameserver解析出这些结果时将会采用 fallback的解析结果
+  #     # 这些网段的结果会被视为污染, nameserver解析出这些结果时将会采用 fallback的解析结果
   #     - '+.google.com'
   #     - '+.facebook.com'
   #     - '+.youtube.com'
@@ -250,7 +257,7 @@ dns: # DNS server settings
 
   fake-ip-filter: 
     # Hostnames in this list will not be resolved with fake IPs, i.e. questions to these domain names will always be answered with their real IP addresses
-    # fakeip 过滤，以下地址不会下发 fakeip 映射用于连接
+    # fakeip 过滤, 以下地址不会下发 fakeip 映射用于连接
     # adguard
     - 'adguardteam.github.io'
     - 'adrules.top'
@@ -413,7 +420,7 @@ dns: # DNS server settings
  # dns redir-host
   # enable: true
   # cache-algorithm: arc
-  # prefer-h3: false # 开启 DoH 支持 HTTP/3，将并发尝试
+  # prefer-h3: false # 开启 DoH 支持 HTTP/3, 将并发尝试
   # use-hosts: true # lookup hosts and return IP record
   # use-system-hosts: true
   # respect-rules: false
@@ -422,13 +429,13 @@ dns: # DNS server settings
 
   # default-nameserver: / fallback: / nameserver: / nameserver-policy: / proxy-server-nameserver:
   # default-nameserver: # These nameservers are used to resolve the DNS nameserver hostnames below.
-    # - 233.5.5.5
+    # - 223.5.5.5
     # - 119.29.29.29
     # - 8.8.8.8
 
   # enhanced-mode: redir-host
 
-  # nameserver-policy: # 指定域名查询的解析服务器，可使用 geosite, 优先于 nameserver/fallback 查询
+  # nameserver-policy: # 指定域名查询的解析服务器, 可使用 geosite, 优先于 nameserver/fallback 查询
     # '+.arpa': '10.0.0.1'
     # 'rule-set:cn':
       # - https://doh.pub/dns-query
@@ -438,20 +445,20 @@ dns: # DNS server settings
     # "+.steampowered.com": 
       # - "1.0.0.1"
     # "geosite:cn":
-      # - 233.5.5.5
+      # - 223.5.5.5
       # - 119.29.29.29
     # "geosite:cn,private,apple":
       # - https://doh.pub/dns-query
       # - https://dns.alidns.com/dns-query
     # "geosite:category-ads-all": rcode://success
     # "www.baidu.com,+.google.cn": [223.5.5.5, https://dns.alidns.com/dns-query]
-    # "rule-set:global,dns": 8.8.8.8  # rule-set:global，dns 为 rule-providers 中的名为 global 和 dns 规则订阅，且 behavior 必须为 domain/classical，当为 classical 时仅会生效域名类规则
+    # "rule-set:global,dns": 8.8.8.8  # rule-set:global, dns 为 rule-providers 中的名为 global 和 dns 规则订阅, 且 behavior 必须为 domain/classical, 当为 classical 时仅会生效域名类规则
 
   # Supports UDP, TCP, DoT, DoH, DoQ. You can specify the port to connect to.
   # All DNS questions are sent directly to the nameserver, without proxies involved. Clash answers the DNS question with the first result gathered.
   # nameserver: # DNS 主要域名配置
     # - 119.29.29.29
-    # - 233.5.5.5
+    # - 223.5.5.5
     # - 8.8.8.8
 
     # - 8.8.8.8
@@ -465,7 +472,7 @@ dns: # DNS server settings
   # fallback: 
   #   # When `fallback` is present, the DNS server will send concurrent requests to the servers in this section along with servers in `nameservers`.
   #   # The answers from fallback servers are used when the GEOIP country is not `CN`.
-  #   # 后备域名解析服务器，一般情况下使用境外 DNS, 保证结果可信，配置 fallback后默认启用 fallback-filter,geoip-code为 cn
+  #   # 后备域名解析服务器, 一般情况下使用境外 DNS, 保证结果可信, 配置 fallback后默认启用 fallback-filter,geoip-code为 cn
 
   #   # dns example (test)
   #   - https://dns.csaonline.de/dns-query
@@ -481,7 +488,7 @@ dns: # DNS server settings
   #   - https://223.5.5.5/dns-query
   #   - 1.0.0.1
   #   # - 119.29.29.29
-  #   # - 233.5.5.5
+  #   # - 223.5.5.5
   #   - tls://223.5.5.5:853
 
   # proxy-server-nameserver:
@@ -494,7 +501,7 @@ dns: # DNS server settings
 
   # fallback-filter:
   #   # If IP addresses resolved with servers in `nameservers` are in the specified subnets below, they are considered invalid and results from `fallback` servers are used instead.
-  #   # 后备域名解析服务器筛选，满足条件的将使用 fallback结果或只使用 fallback解析
+  #   # 后备域名解析服务器筛选, 满足条件的将使用 fallback结果或只使用 fallback解析
 
   #   geoip: true # 是否启用 geoip 判断
   #     # `nameserver` is used to resolve IP address: 
@@ -510,23 +517,23 @@ dns: # DNS server settings
   #     # This is a countermeasure against DNS pollution attacks.
 
   #   geoip-code: CN 
-  #     # 可选值为 国家缩写，默认值为 CN
+  #     # 可选值为 国家缩写, 默认值为 CN
   #     # 除了 geoip-code 配置的国家 IP, 其他的 IP 结果会被视为污染
-  #     # geoip-code 配置的国家的结果会直接采用，否则将采用 fallback结果
-  #     # 即，当 nameserver 域名的 IP 查询 geoip 库为 CN 时，不使用 fallback 中的 DNS 查询结果
+  #     # geoip-code 配置的国家的结果会直接采用, 否则将采用 fallback结果
+  #     # 即, 当 nameserver 域名的 IP 查询 geoip 库为 CN 时, 不使用 fallback 中的 DNS 查询结果
 
   #   # geosite:
   #     # 可选值为对于的 geosite 内包含的集合
-  #     # geosite 列表的内容被视为已污染，匹配到 geosite 的域名，将只使用 fallback解析，不去使用 nameserver
+  #     # geosite 列表的内容被视为已污染, 匹配到 geosite 的域名, 将只使用 fallback解析, 不去使用 nameserver
   #     # - gfw
 
   #   ipcidr: # 如果不匹配 ipcidr 则使用 nameservers 中的结果
   #     # 书写内容为 IP/掩码
-  #     # 这些网段的结果会被视为污染，nameserver解析出这些结果时将会采用 fallback的解析结果
+  #     # 这些网段的结果会被视为污染, nameserver解析出这些结果时将会采用 fallback的解析结果
   #     - 240.0.0.0/4
 
   #   domain:
-  #     # 这些网段的结果会被视为污染，nameserver解析出这些结果时将会采用 fallback的解析结果
+  #     # 这些网段的结果会被视为污染, nameserver解析出这些结果时将会采用 fallback的解析结果
   #     - '+.google.com'
   #     - '+.facebook.com'
   #     - '+.youtube.com'
@@ -564,14 +571,14 @@ dns: # DNS server settings
  # dns references
   # fallback:
     # - '8.8.8.8#en0' # 兼容指定 DNS 出口网卡
-    # - 'tcp://1.1.1.1#ProxyGroupName' # 指定 DNS 过代理查询，ProxyGroupName 为策略组名或节点名，过代理配置优先于配置出口网卡，当找不到策略组或节点名则设置为出口网卡 # - 'tcp://1.1.1.1#en0'
+    # - 'tcp://1.1.1.1#ProxyGroupName' # 指定 DNS 过代理查询, ProxyGroupName 为策略组名或节点名, 过代理配置优先于配置出口网卡, 当找不到策略组或节点名则设置为出口网卡 # - 'tcp://1.1.1.1#en0'
     # - 1.0.0.1
     # - 8.8.8.8 # default value
     # - 9.9.9.11
     # - 114.114.114.114 # default value
     # - 119.29.29.29
     # - 149.112.112.11
-    # - 233.5.5.5
+    # - 223.5.5.5
     # - dhcp://en0 # dns from dhcp
     # - https://[2001:4860:4860::64]/dns-query
     # - https://[2001:4860:4860::6464]/dns-query
@@ -584,7 +591,7 @@ dns: # DNS server settings
     # - https://1.1.1.1/dns-query
     # - https://223.5.5.5/dns-query
     # - https://dns.alidns.com/dns-query
-    # - https://dns.alidns.com/dns-query#h3=true # 强制 HTTP/3，与 perfer-h3 无关，强制开启 DoH 的 HTTP/3 支持，若不支持将无法使用
+    # - https://dns.alidns.com/dns-query#h3=true # 强制 HTTP/3, 与 perfer-h3 无关, 强制开启 DoH 的 HTTP/3 支持, 若不支持将无法使用
     # - https://dns.cloudflare.com/dns-query
     # - https://dns.csaonline.de/dns-query
     # - https://dns.google/dns-query
@@ -608,7 +615,7 @@ dns: # DNS server settings
     # - tls://unfiltered.adguard-dns.com
 
 tun:
-  enable: true
+  enable: true  # true / false
   stack: gvisor   # system / gvisor / mixed
     # - system
     #   直接调用操作系统的 TCP/IP 协议栈
@@ -628,7 +635,7 @@ tun:
     #   两者优点结合, 适合绝大多数场景
 
   auto-route: true
-  auto-redirect: true
+  auto-redirect: true # options: true / false. when true, machine needs nftables, but ASUS Merlin Firmware / merlinclash use iptables
   auto-detect-interface: true
   dns-hijack:
     - any:53
@@ -636,7 +643,7 @@ tun:
     # - 8.8.8.8:53
     # - tcp://8.8.8.8:53
   #   device: utun0
-  mtu: 9000
+  mtu: 9000 # 1500
     # mtu: max-transmission-unit
   strict-route: false # true
   #   gso: true
@@ -736,9 +743,9 @@ tun:
       # localhost,127.*,255.255.255.255,192.0.0.*,192.88.99.*,10.*,172.16.*,172.17.*,172.18.*,172.19.*,172.20.*,172.21.*,172.22.*,172.23.*,172.24.*,172.25.*,172.26.*,172.27.*,172.28.*,172.29.*,172.30.*,172.31.*,192.168.*,169.254.*,10.8.0.*,192.0.2.*,198.51.100.*,203.0.113.*,100.64.*,100.65.*,100.66.*,100.67.*,100.68.*,100.69.*,100.70.*,100.71.*,100.72.*,100.73.*,100.74.*,100.75.*,100.76.*,100.77.*,100.78.*,100.79.*,100.80.*,100.81.*,100.82.*,100.83.*,100.84.*,100.85.*,100.86.*,100.87.*,100.88.*,100.89.*,100.90.*,100.91.*,100.92.*,100.93.*,100.94.*,100.95.*,100.96.*,100.97.*,100.98.*,100.99.*,100.100.*,100.101.*,100.102.*,100.103.*,100.104.*,100.105.*,100.106.*,100.107.*,100.108.*,100.109.*,100.110.*,100.111.*,100.112.*,100.113.*,100.114.*,100.115.*,100.116.*,100.117.*,100.118.*,100.119.*,100.120.*,100.121.*,100.122.*,100.123.*,100.124.*,100.125.*,100.126.*,100.127.*,224.*,225.*,226.*,227.*,228.*,229.*,230.*,231.*,232.*,233.*,234.*,235.*,236.*,237.*,238.*,239.*,240.*,241.*,242.*,243.*,244.*,245.*,246.*,247.*,248.*,249.*,250.*,251.*,252.*,253.*,254.*,255.*,239.255.255.250,<local>
 
 #  find-process-mode has 3 values: always, strict, off
-#  - always, 开启，强制匹配所有进程
-#  - strict, 默认，由 clash 判断是否开启
-#  - off, 不匹配进程，推荐在路由器上使用此模式
+#  - always, 开启, 强制匹配所有进程
+#  - strict, 默认, 由 clash 判断是否开启
+#  - off, 不匹配进程, 推荐在路由器上使用此模式
 find-process-mode: off
 
 # 自定义 geodata url
@@ -759,16 +766,16 @@ find-process-mode: off
   # mmdb: "https://fastly.jsdelivr.net/gh/MetaCubeX/meta-rules-dat@release/geoip.metadb"
 
 # tls:
-  # certificate: string # 证书 PEM 格式，或者 证书的路径
-  # private-key: string # 证书对应的私钥 PEM 格式，或者私钥路径
+  # certificate: string # 证书 PEM 格式, 或者 证书的路径
+  # private-key: string # 证书对应的私钥 PEM 格式, 或者私钥路径
 
-# 全局 TLS 指纹，优先低于 proxy 内的 client-fingerprint
-# 可选： "chrome","firefox","safari","ios","random","none" options.
+# 全局 TLS 指纹, 优先低于 proxy 内的 client-fingerprint
+# 可选: "chrome","firefox","safari","ios","random","none" options.
 # Utls is currently support TLS transport in TCP/grpc/WS/HTTP for VLESS/Vmess and trojan.
 # global-client-fingerprint: chrome
 
 proxies:
-  # cipher 支持：
+  # cipher 支持:
   #   aes-128-gcm aes-192-gcm aes-256-gcm
   #   aes-128-cfb aes-192-cfb aes-256-cfb
   #   aes-128-ctr aes-192-ctr aes-256-ctr
@@ -1078,6 +1085,11 @@ rules:
 
     # RULE-SET, https://cdn.jsdelivr.net/gh/Kimberlysz/shadowrocket-rules@refs/heads/release/ruleset/rejectRuleset.txt, proxy
     # RULE-SET, https://cdn.jsdelivr.net/gh/Kimberlysz/shadowrocket-rules@refs/heads/release/ruleset/rejectRuleset.txt, reject
+
+ # block udp:443 rules
+  # Meta 的 xtls-* 流控实际上与 Xray-core 中的 xtls-*-udp443 等效, 如需拦截 443 端口的 UDP 流量, 请使用逻辑规则: AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
+    # 屏蔽 QUIC / HTTP3 流量, 防 UDP 穿透真实 IP
+    # - AND, ((NETWORK,UDP), (DST-PORT,443)), REJECT
 
  # Ads (domain-list-community)
   # #
@@ -5397,7 +5409,7 @@ rules:
     # - DOMAIN-SUFFIX, pagescube.com, PROXY
     # - DOMAIN-SUFFIX, powerapp.io, PROXY
 
-    # 华为云 CDN CNAME 域名，按 ICP 备案序号排列
+    # 华为云 CDN CNAME 域名, 按 ICP 备案序号排列
     # - DOMAIN-SUFFIX, cdnhwchcg02.com, PROXY
     # - DOMAIN-SUFFIX, cdnhwcurq03.com, PROXY
     # - DOMAIN-SUFFIX, cdnhwczba04.com, PROXY
@@ -5495,7 +5507,7 @@ rules:
     # - DOMAIN-SUFFIX, cdnhwcojn124.cn, PROXY
     # - DOMAIN-SUFFIX, cdnhwcscc123.cn, PROXY
 
-    # 华为云关联域名，按 ICP 备案序号排列
+    # 华为云关联域名, 按 ICP 备案序号排列
     # - DOMAIN-SUFFIX, o7mu8.cn, PROXY
     # - DOMAIN-SUFFIX, 59bob.cn, PROXY
     # - DOMAIN-SUFFIX, tc3bl.cn, PROXY
@@ -13516,7 +13528,7 @@ rules:
     # - DOMAIN-SUFFIX, xwbank.com, PROXY
     # 北京中关村银行股份有限公司 Beijing Zhongguancun Bank Corporation Limited
     # - DOMAIN-SUFFIX, zgcbank.com, PROXY
-    # 吉林亿联银行股份有限公司 JILIN YILLION BANK CO.，LTD.
+    # 吉林亿联银行股份有限公司 JILIN YILLION BANK CO., LTD.
     # - DOMAIN-SUFFIX, yillionbank.com, PROXY
     # 武汉众邦银行股份有限公司 WUHANZBANK CO.,LTD.
     # - DOMAIN-SUFFIX, z-bank.com, PROXY
@@ -13534,7 +13546,7 @@ rules:
     # - DOMAIN-SUFFIX, newupbank.com, PROXY
     # 江西裕民银行股份有限公司 JIANGXI YUMIN BANK CO., LTD.
     # - DOMAIN-SUFFIX, ymbank.com, PROXY
-    # 无锡锡商银行股份有限公司 WUXI XISHANG BANK CO.，LTD.
+    # 无锡锡商银行股份有限公司 WUXI XISHANG BANK CO., LTD.
     # - DOMAIN-SUFFIX, wxsbank.com, PROXY
 
    # category-bank-ir (@ir)
@@ -15165,7 +15177,7 @@ rules:
     # 华图
     # - DOMAIN-SUFFIX, huatu.com, PROXY
     # - DOMAIN-SUFFIX, sydw8.com, PROXY
-    # 中科大数据研究院，豫ICP备19023555号
+    # 中科大数据研究院, 豫ICP备19023555号
     # - DOMAIN-SUFFIX, ictbda.cn, PROXY
     # - DOMAIN-SUFFIX, ictbda.com, PROXY
     # - DOMAIN-SUFFIX, modex.com.cn, PROXY
@@ -16026,7 +16038,7 @@ rules:
     # - DOMAIN-SUFFIX, zongheng.com, PROXY
 
     # 娱乐资讯媒体
-    # 该部分参考了中文维基百科的「来源考量」：
+    # 该部分参考了中文维基百科的「来源考量」:
     # - https://zh.wikipedia.org/wiki/WikiProject:电子游戏/来源考量
     # - https://zh.wikipedia.org/wiki/WikiProject:ACG/來源考量
 
@@ -30592,7 +30604,7 @@ rules:
     ## 妙手医生
     # - DOMAIN-SUFFIX, miaoshou.net, PROXY
     # - DOMAIN-SUFFIX, miaoshoucdn.com, PROXY
-    ## 仁科医疗科技有限公司服务域名，为北大口腔和一些其他国内医院小程序提供服务
+    ## 仁科医疗科技有限公司服务域名, 为北大口腔和一些其他国内医院小程序提供服务
     # - DOMAIN-SUFFIX, mingxuan.store, PROXY
     ## 山西省预约诊疗服务平台
     # - DOMAIN-SUFFIX, sxyygh.com, PROXY
@@ -41188,7 +41200,7 @@ rules:
    # qcloud
     - DOMAIN-SUFFIX, intltencentcos.com, PROXY
 
-    # COS 使用到的非中国大陆的地域与可用区，参见 https://cloud.tencent.com/document/product/436/6224
+    # COS 使用到的非中国大陆的地域与可用区, 参见 https://cloud.tencent.com/document/product/436/6224
     - DOMAIN-SUFFIX, ap-hongkong.myqcloud.com, PROXY       #中国香港
     - DOMAIN-SUFFIX, ap-singapore.myqcloud.com, PROXY      #新加坡
     - DOMAIN-SUFFIX, ap-mumbai.myqcloud.com, PROXY         #孟买
