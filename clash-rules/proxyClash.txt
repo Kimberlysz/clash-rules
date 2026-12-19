@@ -88,6 +88,9 @@ payload:
    # airbyte
     - '+.airbyte.com'
 
+   # ait
+    - '+.ait.org.tw'
+
    # akamai technologies
     # AS16625 - Akamai Technologies, Inc.
 
@@ -106,6 +109,9 @@ payload:
    # alpineschools.org
     - '+.alpineschools.org'
 
+   # amagi
+    - '+.amagi.tv'
+
    # amc
     - '+.amc.com'
     - '+.amcn.com'
@@ -116,20 +122,15 @@ payload:
    # americanexpress.com (@test)
     - '+.americanexpress.com'
 
-   # amplitude (@!cn)
-    # 2025-11-01
-    - '+.amplitude.com'
-
    # ancestry
     - '+.ancestry.co.uk'
     - '+.ancestry.com'
     - '+.ancestrycdn.com'
 
    # annas-archive
-    - '+..annas-archive'
+    # - DOMAIN-KEYWORD, .annas-archive, PROXY
     - '+.annas-archive.gd'
     - '+.annas-archive.gl'
-    - '+.annas-archive.li'
     - '+.annas-archive.pk'
 
    # anikai
@@ -138,11 +139,7 @@ payload:
    # aniview
     - '+.aniview.com'
 
-   # apkpure
-    - '+.apkpure.net'
-
    # apple
-    # - '+.amp-api.podcasts.apple.com'
     # - '+.api.spreaker.com'
     # - '+.chrt.fm'
     # - '+.dts.podtrac.com'
@@ -160,9 +157,6 @@ payload:
     # - 'feelinsonice-hrd.appspot.com'
     # - 'feelinsonice.appspot.com'
     # - 'sc-analytics.appspot.com'
-
-   # archiveofourown (@test)
-    - '+.archiveofourown.org'
 
    # arkoselabs
     - 'client-api.arkoselabs.com'
@@ -190,24 +184,15 @@ payload:
    # atlas-games
     - '+.atlas-games.com'
 
-   # atmeta
-    - '+.atmeta.com'
-
    # aviationa2z.com (@test)
     - '+.aviationa2z.com'
 
   # b
-   # b-cdn.net
-    - '+.b-cdn.net'
 
    # badoo
     - '+.badoocdn.com'
     - '+.badoo.com'
     - '+.badoo.app'
-
-   # bandwagonhost
-    # - '+..64clouds'
-    - '+.64clouds.com'
 
    # bankaool
     - '+.bankaool.com'
@@ -220,10 +205,9 @@ payload:
     - '+.bsaber.com'
     - '+.scoresaber.com'
     - '+.skystudioapps.com'
-    - '+.e-hentai.org'
 
    # beetalk
-    # - '+..beetalk'
+    # - DOMAIN-KEYWORD, .beetalk, PROXY
 
    # behance
     - '+.behance.com'
@@ -260,6 +244,9 @@ payload:
 
    # bisepinnovations
     - '+.bisepinnovations.com'
+
+   # bitcointalk
+    - '+.bitcointalk.org'
 
    # bitmain
     - '+.bitmain.com'
@@ -300,6 +287,9 @@ payload:
     - '+.bulbagarden.net'
     - '+.bulbapedia.bulbagarden.net'
 
+   # bullish
+    - '+.bullish.com'
+
    # buly
     - '+.buly.kr'
 
@@ -316,14 +306,10 @@ payload:
    # candy.ai
     - '+.candy.ai'
 
-   # canva
-    - '+.canva.com'
-
    # canyonsdistrict.org
     - '+.canyonsdistrict.org'
 
    # capcut
-    - '+.capcut.com'
     - '+.capcutapi.com'
 
    # cargurus
@@ -357,6 +343,9 @@ payload:
    # celebsunmasked
     - '+.celebsunmasked.com'
 
+   # cerebras
+    - '+.cloud.cerebras.ai'
+
    # character.ai
     - 'beta.character.ai'
 
@@ -386,14 +375,8 @@ payload:
    # cipc.co.za
     - '+.cipc.co.za'
 
-   # civitai
-    - '+.civitai.com'
-
    # clash
     - '+.clash.la'
-
-   # claudemcpcontent
-    - '+.claudemcpcontent.com'
 
    # clemson university
     - '+.clemson.edu'
@@ -423,7 +406,7 @@ payload:
     - '+.cnbetacdn.com'
 
    # co.uk
-    - '+..co.uk'
+    # - DOMAIN-KEYWORD, .co.uk, PROXY
 
    # cochyi
     - '+.ouchyi.support'
@@ -440,21 +423,15 @@ payload:
     - 'sessions.coinbase.com'
     - 'static-assets.coinbase.com'
 
-   # coindesk
-    - '+.coindesk.com'
-
    # coincodex
     - '+.coincodex.com'
 
    # coingecko
-    - '+.coingecko.com'
-
     - 'assets.coingecko.com'
     - 'static.coingecko.com'
 
    # coinmarketcap
     - '+.coinwarz.com'
-    - '+.coinmarketcap.com'
 
    # companiesmarketcap (@test)
     - '+.companiesmarketcap.com'
@@ -465,7 +442,6 @@ payload:
     - 'liberty.complio.com'
 
    # copilot.microsoft
-    - '+.copilot.microsoft.com'
     - '+.sydney.bing.com'
 
    # corehighered
@@ -474,14 +450,8 @@ payload:
    # corelogic
     - '+.corelogic.com'
 
-   # coupang (@test)
-    - '+.coupang.com'
-
    # coveredca.com (@!cn)
     - '+.coveredca.com'
-
-   # coze
-    - '+.coze.com'
 
    # crazypool
     - '+.crazypool.org'
@@ -490,23 +460,14 @@ payload:
     - '+.api.createporn.com'
     - '+.imgpog.com'
 
-   # creditkarma
-    - '+.creditkarma.com'
-
    # creditone bank
     - '+.creditone.com'
     - '+.creditonebank.com'
     - '+.getcreditone.com'
 
-   # crockblock
-    - '+.crocoblock.com'
-
    # crplay (@!cn)
     - '+.crplay.tv'
     - '+.crplaytv.com'
-
-   # cryptocompare
-    - '+.cryptocompare.com'
 
    # cryptotools.net
     - '+.cryptotools.net'
@@ -551,6 +512,9 @@ payload:
    # dailysports
     - '+.dailysports.net'
 
+   # darpa
+    - '+.darpa.mil'
+
    # datarova (@test)
     - '+.datarova.com'
 
@@ -582,7 +546,6 @@ payload:
     # - '+.cdn.registerdisney.go.com'
     # - '+.d9.flashtalking.com'
     # - '+.dssott.com.akamaized.net'
-    # - '+.js-agent.newrelic.com'
     # - '+.search-api-disney.bamgrid.com'
     # - '+.starwave.com'
 
@@ -638,8 +601,8 @@ payload:
    # emol
     - '+.emol.com'
 
-   # engadget
-    - '+.engadget.com'
+   # endoo
+    - '+.ebook.endao.co'
 
    # enterprise
     - '+.enterprise.com'
@@ -672,9 +635,6 @@ payload:
 
    # ethermine
     - '+.ethermine.org'
-
-   # etherscan
-    - '+.etherscan.io'
 
    # ethwscan
     - '+.ethwscan.com'
@@ -747,8 +707,11 @@ payload:
    # findladders
     - '+.findladders.com'
 
+   # finet
+    - '+.finet.hk'
+
    # firebase
-    - 'firebase-settings.crashlytics.com'
+    # - 'firebase-settings.crashlytics.com'
 
    # fiverr
     - '+.fiverr.com'
@@ -793,6 +756,9 @@ payload:
 
    # fotor
     - '+.fotor.com'
+
+   # four.meme
+    - '+.four.meme'
 
    # freedesktop.timedate1
     - '+.org.freedesktop.timedate1'
@@ -860,7 +826,7 @@ payload:
    # github
     # AS36459 - GitHub, Inc.
 
-    # - '+..github'
+    # - DOMAIN-KEYWORD, .github, PROXY
     # - '+.gist.github.com'
     # - '+.raw.githubusercontent.com'
     # - '+.rawgithub.com'
@@ -873,7 +839,7 @@ payload:
 
    # gob.cl
     - '+.gob.cl'
-    # - '+.donacionesley21440.gob.cl'
+    - '+.donacionesley21440.gob.cl'
     # - '+.dt.gob.cl'
     # - '+.ine.gob.cl'
 
@@ -883,68 +849,23 @@ payload:
    # gomovie.sx
     - '+.gomovie.sx'
 
-   # google_4(@!cn)
-    # close at (2026-12-31)
-
-    # All .and domains
-    # and (TLD application withdrawn by Google)
-
-    # All .chrome domains
-    - '+..chrome'
-
-    # All .dclk domains
-    - '+..dclk'
-
-    # All .gbiz domains
-    - '+..gbiz'
-
-    # All .gle domains
-    - '+..gle'
-
-    # All .gmail domains
-    - '+..gmail'
-
-    # All .goo domains
-    - '+..goo'
-
-    # All .goog domains
-    - '+..goog'
-
-    # All .google domains
-    - '+..google'
-
-    # All .guge domains
-    - '+..guge'
-
-    # All .hangout domains
-    - '+..hangout'
-
-    # All .nexus domains
-    - '+..nexus'
-
-    # All .谷歌 domains
-    - '+..xn--flw351e'
-
-    # All .グーグル domains
-    - '+..xn--qcka1pmc'
-
    # google_3 (@!cn)
     # gstatic.com
-    - '+.www.gstatic.com'
+    # - '+.www.gstatic.com'
 
-    # google-analytics.com (@!cn)
-    - '+.google-analytics.com'
-    - '+.www.google-analytics.com'
+    # google-analytics (@!cn)
+    # - '+.google-analytics.com'
+    # - '+.www.google-analytics.com'
 
     # googletagmanager.com (@!cn)
-    - '+.googletagmanager.com'
-    - '+.www.googletagmanager.com'
+    # - '+.googletagmanager.com'
+    # - '+.www.googletagmanager.com'
 
     # # googleadservices.com
     # - '+.googleadservices.com'
 
     # googleapis.com
-    - '+.fonts.googleapis.com'
+    # - '+.fonts.googleapis.com'
 
    # google2 (@!cn)
     # under global mode, dl.google.com redirects to https://google.com/chrome
@@ -972,8 +893,6 @@ payload:
     # - '+.alt4-mtalk.google.com'
     # - '+.alt5-mtalk.google.com'
     # - '+.alt6-mtalk.google.com'
-    # - '+.alt7-mtalk.google.com'
-    # - '+.alt8-mtalk.google.com'
     # - '+.app-measurement.net'
     # - '+.blog.google'
     # - '+.capitalg.com'
@@ -1128,6 +1047,9 @@ payload:
    # gov.uk
     - '+.gov.uk'
 
+   # gov.vn
+    - '+.evisa.gov.vn'
+
    # gptstore.ai
     - '+.gptstore.ai'
 
@@ -1140,6 +1062,10 @@ payload:
    # gtk.pw
     - '+.gtk.pw'
 
+   # guildwars
+    - '+.guildwars.com'
+    - '+.guildwars2.com'
+
    # gumroad
     - '+.gumroad.com'
 
@@ -1151,7 +1077,6 @@ payload:
     - '+.hashrate.to'
 
    # hbomax (@!cn)
-    - '+.h264.io'
     - '+.prd.api.max.com'
     - '+.warnermediacdn.com'
 
@@ -1196,9 +1121,6 @@ payload:
    # honeytoon
     - '+.honeytoon.com'
 
-   # hongxingyunmovie.vip (@!cn)
-    - '+.hongxingyunmovie.vip'
-
    # hostinger
     - '+.hostinger.com'
     - '+.hpanel.hostinger.com'
@@ -1207,11 +1129,11 @@ payload:
    # hotjar
     - '+.hotjar.com'
 
-   # hotstar.com (@!cn)
-    - '+.hotstar.com'
-
    # howtogeek
     - '+.howtogeek.com'
+
+   # huangguo
+    - '+.huangguo.com'
 
    # huaren
     - '+.huaren.us'
@@ -1246,7 +1168,6 @@ payload:
     - '+.ideogram.ai'
 
    # ign
-    - '+.ign.com'
     - '+.ignimgs.com'
 
     - 'assets1.ignimgs.com'
@@ -1279,23 +1200,14 @@ payload:
    # indiatoday.in
     - '+.indiatoday.in'
 
-   # interactivebrokers.com.hk
-    - '+.interactivebrokers.com.hk'
-
    # intermixonline
     - '+.intermixonline.com'
-
-   # intuit
-    - '+.intuit.com'
 
    # invideo.io
     - '+.invideo.io'
 
    # ipdeep
     - '+.ipdeep.com'
-
-   # ipinfo
-    - '+.ipinfo.io'
 
    # irishgenealogy
     - '+.irishgenealogy.ie'
@@ -1328,22 +1240,16 @@ payload:
     - '+.pipecdn.vip'
 
   # j
-   # jkforum.net (@!cn)
-    # keep until: 2025-09-01
-
-    # - '+.jkforum.net'
-    # - '+.mymypic.net'
-    # - '+.mymyads.net'
-    # - '+.mymyuc.net'
+   # jobsdb @test
+    - '+.hk.jobsdb.com'
 
    # jordandistrict.org
     - '+.jordandistrict.org'
     - '+.employment.jordandistrict.org'
 
-   # jotform (@!cn)
-    # keep until: 2025-09-01
-
-    # - '+.jotform.com'
+   # jotform
+    - '+.form.jotform.com'
+    - '+.formjotform.com'
 
    # jupas (@!cn)
     - '+.jupas.com.hk'
@@ -1367,7 +1273,6 @@ payload:
     - '+.kalshi.com'
 
    # kapwing (@!cn)
-    # - '+.amplitude.com'
     - '+.kapwing.com'
 
     - 'cdn-useast1.kapwing.com'
@@ -1443,9 +1348,6 @@ payload:
    # liberty.edu
     - '+.liberty.edu'
 
-   # libgen.rs
-    - '+.libgen.rs'
-
    # libkey
     - '+.libkey.io'
 
@@ -1459,10 +1361,8 @@ payload:
     - '+.lifemission.church'
 
    # line
-    - '+.line-apps.com'
     # - '+.line-scdn.net'
     - '+.tlanyan.me'
-    - '+.naver.jp'
 
    # linkedin
     - 'lnkd.demdex.net'
@@ -1507,9 +1407,6 @@ payload:
     - '+.luxor.tech'
 
   # m
-   # ma.ne
-    - '+.hu.ma.ne'
-
    # magic
     - '+.wizards.com'
     - '+.mtgarena.com'
@@ -1522,9 +1419,8 @@ payload:
     - '+.makeuseof.com'
     - '+.makeuseofimages.com'
 
-   # manus
-    - '+.manus.im'
-    - '+.manuscdn.com'
+   # masslive
+    - '+.masslive.com'
 
    # matrix.one
     - '+.matrix.one'
@@ -1545,6 +1441,9 @@ payload:
 
     - '+.memberpress.com'
 
+   # meshy
+    - '+.meshy.ai'
+
    # metacareers
     - '+.metacareers.com'
 
@@ -1556,73 +1455,8 @@ payload:
     - '+.mgstage.com'
 
    # microsoft
-    # (close at 2026-12-31)
-    # All .microsoft domains
-    - '+..microsoft'
-
-    # All .hotmail domains
-    - '+..hotmail'
-
-    # All .office domains
-    - '+..office'
-
-    # All .skype domains
-    - '+..skype'
-
-    # All .windows domains
-    - '+..windows'
-
     # microsoft 365
     - '+.clipchamp.com'
-
-    # Others, outlook, teams (@!cn)
-    # - '+.cdn.office.net'
-    # - '+.mp.microsoft.com'
-    # - '+.presence.teams.live.com'
-    # - '+.teams.events.data.microsoft.com'
-    # - '+.teams.live.com'
-    # - '+.teams.microsoft.com'
-
-    # windows initial setup download
-    - '+.tlu.dl.delivery.mp.microsoft.com'
-
-    # AS8075 - Microsoft Corporation
-
-    # - '+..onedrive'
-    # - '+.aadrm.com'
-    # - '+.acompli.com'
-    # - '+.acompli.net'
-    # - '+.assets-yammer.com'
-    # - '+.azurerms.com'
-    # - '+.edgesuite.net'
-    # - '+.lync.com'
-    # - '+.mobile.pipe.aria.microsoft.com'
-    # - '+.msappproxy.net'
-    # - '+.msauthimages.net'
-    # - '+.msftauthimages.net'
-    # - '+.msftconnecttest.com'
-    # - '+.msftidentity.com'
-    # - '+.msidentity.com'
-    # - '+.mstea.ms'
-    # - '+.oaspapps.com'
-    # - '+.odc.officeapps.live.com'
-    # - '+.officeppe.net'
-    # - '+.outlookmobile.com'
-    # - '+.phonefactor.net'
-    # - '+.photos.live.com'
-    # - '+.skyapi.live.net'
-    # - '+.skydrive.wns.windows.com'
-    # - '+.skypeforbusiness.com'
-    # - '+.spoprod-a.akamaihd.net'
-    # - '+.sway-extensions.com'
-    # - '+.uservoice.com'
-    # - '+.vortex.data.microsoft.com'
-    # - '+.windows-ppe.net'
-    # - '+.wunderlist.com'
-    # - '+.yammerusercontent.com'
-
-    # - '+.images-eds-ssl.xboxlive.com'
-    # - '+.storeedgefd.dsx.mp.microsoft.com'
 
    # mintmobile
     - '+.mintmobile.com'
@@ -1671,6 +1505,9 @@ payload:
     # - '+.news.hk.msn.com'
     # - '+.news.msn.com.tw'
 
+   # mtgsalvation @test
+    - '+.mtgsalvation.com'
+
    # mujeresconpoder (@!cn)
     - '+.acceso.mujeresconpoder.com'
 
@@ -1710,6 +1547,10 @@ payload:
     - 'liveengage.navyfederal.org'
     - 'navyfederalcu.tt.omtrdc.net'
 
+   # ne
+    # ma.ne
+    - '+.hu.ma.ne'
+
    # nelnet
     - 'secure.nelnet.com'
     - 'extsvc.nelnet.net'
@@ -1719,10 +1560,10 @@ payload:
     - '+.nelnet.com'
 
    # netflix
-    # - '+.Argo*'
+    # - USER-AGENT, Argo*, PROXY
 
-    # - '+..dualstack.apiproxy-'
-    # - '+..dualstack.ichnaea-web-'
+    # - DOMAIN-KEYWORD, .dualstack.apiproxy-, PROXY
+    # - DOMAIN-KEYWORD, .dualstack.ichnaea-web-, PROXY
     # - '+.netflixdnstest0.com'
 
    # newcannabisventures
@@ -1754,9 +1595,6 @@ payload:
    # note
     - '+.note.com'
 
-   # notepad++
-    - '+.notepad-plus-plus.org'
-
    # noviosfalabella (deprecated)
     - '+.noviosfalabella.com'
 
@@ -1778,6 +1616,9 @@ payload:
     - 'graph.oculus.com'
     - 'oculus.fbthirdpartypixel.com'
 
+   # ok-john
+    - '+.ok-john.us'
+
    # okcoin
     - '+.okcoin.com'
 
@@ -1787,8 +1628,6 @@ payload:
     - '+.okcupid.com'
 
    # okx
-    - '+.okx.com'
-
     - 'static.okx.com'
 
    # oldmapsonline.org (@!cn)
@@ -1821,20 +1660,14 @@ payload:
    # onlineaccount.net
     - '+.onlineaccount.net'
 
-   # onlyfans
-    - '+.onlyfans.com'
-
    # openai
     - 'tcr9i.chat.openai.com'
 
-   # openart.ai
-    - '+.openart.ai'
+   # openheart.hk (test)
+    - '+.openheart.hk'
 
    # openinventionnetwork
     - '+.openinventionnetwork.com'
-
-   # opensea
-    - '+.opensea.io'
 
    # optimizely
     - '+.optimizely.com'
@@ -1876,7 +1709,6 @@ payload:
    # paramount plus (@!cn)
     # - '+.pplusstatic.com'
 
-    - '+.cbsi.live.ott.irdeto.com'
     - '+.cws.conviva.com'
     - '+.js.appboycdn.com'
     - '+.paramountplus.qflm.net'
@@ -1885,6 +1717,9 @@ payload:
    # patreon
     - 'c15.patreon.com'
     - 'c5.patreon.com'
+
+   # paxos
+    - '+.paxos.com'
 
    # pay1040
     - '+.pay1040.com'
@@ -1900,6 +1735,10 @@ payload:
 
    # pbskids.org
     - '+.pbskids.org'
+
+   # pcfactory
+    - '+.pcfactory.cl'
+    - '+.pcfactoryusa.com'
 
    # pcgamesn
     - '+.pcgamesn.com'
@@ -1941,6 +1780,9 @@ payload:
     - '+.analytics.placer.ai'
     - '+.placer.ai'
 
+   # pluto tv
+    - '+.plutostatic.tv'
+
    # pmpmanage
     - '+.pmpmanage.com'
     - '+.pmprollc.com'
@@ -1971,11 +1813,20 @@ payload:
    # powerpackelements
     - '+.powerpackelements.com'
 
+   # pprune
+    - '+.pprune.org'
+
    # previred
     - '+.previred.com'
 
+   # printables
+    - '+.printables.com'
+
    # printmailsystems (deprecated)
     - '+.printmailsystems.com'
+
+   # prittsfuneralhome
+    - '+.prittsfuneralhome.com'
 
    # promeai.pro (@!cn)
     - '+.promeai.pro'
@@ -2012,7 +1863,6 @@ payload:
    # quantfury
     - '+.quantfury.com'
     - '+.trdngbcknd.com'
-    - '+.appsflyersdk.com'
 
    # quantummetric
     - '+.quantummetric.com'
@@ -2027,10 +1877,6 @@ payload:
 
     - 'dev.visualwebsiteoptimizer.com'
 
-   # raspberrypi.org
-    - '+.raspberrypi.org'
-    - '+.raspbian.org'
-
    # rbfcu
     - '+.rbfcu.org'
 
@@ -2044,7 +1890,7 @@ payload:
     - '+.reelshort.com'
 
    # recaptcha
-    - '+.recaptcha.net'
+    # - '+.recaptcha.net'
 
    # remove.bg
     - '+.remove.bg'
@@ -2052,11 +1898,11 @@ payload:
    # rexresearch1
     - '+.rexresearch1.com'
 
+   # rfi
+    - '+.rfi.fr'
+
    # rm
     - '+.Ib.assessor.rm.com'
-
-   # roblox
-    - '+.roblox.com'
 
    # roboflow
     - '+.roboflow.com'
@@ -2095,6 +1941,9 @@ payload:
    # schema
     - '+.schema.org'
 
+   # schoology
+    - '+.schoology.com'
+
    # screenrant
     - '+.screenrant.com'
 
@@ -2103,6 +1952,9 @@ payload:
     - '+.scribdassets.com'
 
     - 'wa.scribd.com'
+
+   # scryfall
+    - '+.scryfall.com'
 
    # sedl.org
     - '+.sedl.org'
@@ -2115,6 +1967,9 @@ payload:
 
    # shadowfly
     - '+.shadowfly.org'
+
+   # shadowrocket
+    - '+.shadowrocket.id'
 
    # shaneco
     - '+.shaneco.com'
@@ -2193,6 +2048,9 @@ payload:
 
    # squarespace (@!cn)
     - '+.squarespace.com'
+
+   # standwithjensen
+    - '+.standwithjensen.com'
 
    # starford
     - '+.starford.com'
@@ -2278,14 +2136,14 @@ payload:
     - '+.techbang.com'
 
    # techcrunch
-    # - '+..techcrunch'
+    # - DOMAIN-KEYWORD, .techcrunch, PROXY
     # - '+.techcrunch.com'
 
    # tel.meet
     - '+.tel.meet'
 
    # telegram
-    # - '+..telegram'
+    # - DOMAIN-KEYWORD, .telegram, PROXY
     # - '+.updates.tdesktop.com'
 
    # teleseer
@@ -2296,8 +2154,6 @@ payload:
     - '+.temu.com'
 
    # tenor
-    - '+.tenor.com'
-
     - 'media.tenor.com'
 
    # terafab
@@ -2359,9 +2215,6 @@ payload:
    # thirdiron
     - '+.thirdiron.com'
 
-   # threads
-    - '+.threads.net'
-
    # threatconnect
     - '+.threatconnect.com'
 
@@ -2380,9 +2233,6 @@ payload:
     - '+.tibetoffice.org'
     - '+.tibetoffice.com.au'
 
-   # tidal
-    - '+.tidal.com'
-
    # tiktok (@!cn)
     - '+.appsflyer.com'
     - '+.bytegecko-i18n.com'
@@ -2392,15 +2242,14 @@ payload:
     - '+.snapkit.com'
 
     # (@!cn)
-    - '+.-att.com'
-    - '+.-tiktokcdn-com'
-    - '+.app-analytics-services-att.com'
-    - '+.app-analytics-services.com'
+    # - DOMAIN-KEYWORD, -att.com, PROXY
+    # - DOMAIN-KEYWORD, -tiktokcdn-com, PROXY
+    # - '+.app-analytics-services-att.com'
+    # - '+.app-analytics-services.com'
     - '+.starling.tiktokv.eu'
-    - '+.tiktokcdn-eu.com'
     - '+.tokopediax.com'
 
-    # - '+.TikTok*'
+    # - USER-AGENT, TikTok*, PROXY
 
    # tiktokglobalshop
     - '+.tiktokglobalshop.com'
@@ -2420,9 +2269,6 @@ payload:
    # todoist
     - '+.todoist.com'
     - 'todoist.b-cdn.net'
-
-   # tokyo-hot
-    - '+.tokyo-hot.com'
 
     - 'my.cdn.tokyo-hot.com'
 
@@ -2472,9 +2318,6 @@ payload:
    # tron.network
     - '+.developers.tron.network'
 
-   # trustwallet
-    - '+.trustwallet.com'
-
    # tunein
     # - '+.tunein.com'
 
@@ -2498,6 +2341,10 @@ payload:
    # tvlicensing.co.uk
     - '+.tvlicensing.co.uk'
 
+   # tw
+    # fbs.com.tw
+    - '+.fbs.com.tw'
+
    # tw.tomonews.ne
     - '+.tw.tomonews.net'
 
@@ -2506,6 +2353,9 @@ payload:
 
    # twitonmsn
     - '+.twitonmsn.com'
+
+   # twstalker
+    - '+.w.twstalker.com'
 
    # tymebank.co.za
     - '+.tymebank.co.za'
@@ -2533,8 +2383,15 @@ payload:
    # updraftplus
     - '+.updraftplus.com'
 
+   # us
+    # ma
+    - '+.ma.us'
+
    # userbenchmark
     - '+.userbenchmark.com'
+
+   # usphonebook
+    - '+.usphonebook.com'
 
    # usvisascheduling (@test)
     - '+.usvisascheduling.com'
@@ -2546,9 +2403,6 @@ payload:
     - '+.uwf.edu'
 
   # v
-   # v2fly.org
-    - '+.v2fly.org'
-
    # vantagemarkets
     - '+.vantagemarkets.com'
 
@@ -2591,15 +2445,17 @@ payload:
    # volumio
     - '+.volumio.com'
 
-   # vpnmentor
-    - '+.vpnmentor.com'
-
   # w
    # wakenbakery
     - '+.wakenbakery.net'
 
    # wallmama
     - '+.wallmama.com'
+
+   # warframe
+    - '+.warframestat.us'
+    - '+.warframe.com'
+    - '+.warframe-foundry.app'
 
    # washoecountylibrary.us
     - '+.washoecountylibrary.us'
@@ -2623,6 +2479,9 @@ payload:
    # webassign.net
     - '+.webassign.net'
 
+   # weebly
+    - '+.weebly.com'
+
    # wenxuecity
     - '+.wenxuecity.com'
 
@@ -2636,10 +2495,7 @@ payload:
     - '+.whalestonpool.com'
 
    # whatsapp
-    # - '+..whatsapp'
-
-   # whoer.net
-    - '+.whoer.net'
+    # - DOMAIN-KEYWORD, .whatsapp, PROXY
 
    # whosampled
     - '+.whosampled.com'
@@ -2647,11 +2503,11 @@ payload:
    # winscp.net
     - '+.cdn.winscp.net'
 
-   # wise (@test)
-    - '+.wise.com'
-
    # wisconsinregisteredagent.net
     - '+.wisconsinregisteredagent.net'
+
+   # workos
+    - '+.workos.com'
 
    # workspace(@!cn)
     - '+.workspace.com'
@@ -2671,7 +2527,7 @@ payload:
    # worldwidephotowalk
     - '+.worldwidephotowalk.com'
 
-   # wowhead.com (@!cn)
+   # wowhead(@!cn)
     - '+.wowhead.com'
 
    # wsimg
@@ -2682,7 +2538,6 @@ payload:
    # xbox
     - '+.xboxab.net'
     - '+.xboxservice.com'
-    - '+.gamepass.com'
 
    # xhpro
     - '+.xhpro.live'
@@ -2695,16 +2550,12 @@ payload:
 
   # y
    # yandex
-    - '+.yandex.com'
     - '+.yandex.disk'
-    - '+.yandex.ru'
 
     - 'disk.yandex.ru'
     - 'frontend.vh.yandex.ru'
 
    # yahoo
-    # - '+..yahoo'
-
     # - '+.blogs.yahoo.co.jp'
     # - '+.buy.yahoo.com.tw'
     # - '+.duckduckgo-owned-server.yahoo.net'
@@ -2748,17 +2599,17 @@ payload:
 
     # - '+.yt3.ggpht.com'
     # - 'yt3.ggpht.com'
-    # - '+.com.google.ios.youtube*'
-    # - '+.com.google.ios.youtubemusic*'
-    # - '+.YouTube*'
-    # - '+.YouTubeMusic*'
+    # - USER-AGENT, com.google.ios.youtube*, PROXY
+    # - USER-AGENT, com.google.ios.youtubemusic*, PROXY
+    # - USER-AGENT, YouTube*, PROXY
+    # - USER-AGENT, YouTubeMusic*, PROXY
 
    # yts.mx (@!cn)
     - '+.yts.mx'
 
   # z
-   # z-lib.io
-    - '+.z-lib.io'
+   # z-lib
+    - '+.z-lib.co'
 
    # zillow (@!cn)
     - '+.zillow.com'

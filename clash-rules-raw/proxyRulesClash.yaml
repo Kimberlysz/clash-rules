@@ -103,6 +103,9 @@ rules:
    # airbyte
     - DOMAIN-SUFFIX, airbyte.com, PROXY
 
+   # ait
+    - DOMAIN-SUFFIX, ait.org.tw, PROXY
+
    # akamai technologies
     # AS16625 - Akamai Technologies, Inc.
 
@@ -121,6 +124,9 @@ rules:
    # alpineschools.org
     - DOMAIN-SUFFIX, alpineschools.org, PROXY
 
+   # amagi
+    - DOMAIN-SUFFIX, amagi.tv, PROXY
+
    # amc
     - DOMAIN-SUFFIX, amc.com, PROXY
     - DOMAIN-SUFFIX, amcn.com, PROXY
@@ -131,10 +137,6 @@ rules:
    # americanexpress.com (@test)
     - DOMAIN-SUFFIX, americanexpress.com, PROXY
 
-   # amplitude (@!cn)
-    # 2025-11-01
-    - DOMAIN-SUFFIX, amplitude.com, PROXY
-
    # ancestry
     - DOMAIN-SUFFIX, ancestry.co.uk, PROXY
     - DOMAIN-SUFFIX, ancestry.com, PROXY
@@ -144,7 +146,6 @@ rules:
     - DOMAIN-KEYWORD, .annas-archive, PROXY
     - DOMAIN-SUFFIX, annas-archive.gd, PROXY
     - DOMAIN-SUFFIX, annas-archive.gl, PROXY
-    - DOMAIN-SUFFIX, annas-archive.li, PROXY
     - DOMAIN-SUFFIX, annas-archive.pk, PROXY
 
    # anikai
@@ -153,11 +154,7 @@ rules:
    # aniview
     - DOMAIN-SUFFIX, aniview.com, PROXY
 
-   # apkpure
-    - DOMAIN-SUFFIX, apkpure.net, PROXY
-
    # apple
-    # - DOMAIN-SUFFIX, amp-api.podcasts.apple.com, PROXY
     # - DOMAIN-SUFFIX, api.spreaker.com, PROXY
     # - DOMAIN-SUFFIX, chrt.fm, PROXY
     # - DOMAIN-SUFFIX, dts.podtrac.com, PROXY
@@ -175,9 +172,6 @@ rules:
     # - DOMAIN, feelinsonice-hrd.appspot.com, PROXY
     # - DOMAIN, feelinsonice.appspot.com, PROXY
     # - DOMAIN, sc-analytics.appspot.com, PROXY
-
-   # archiveofourown (@test)
-    - DOMAIN-SUFFIX, archiveofourown.org, PROXY
 
    # arkoselabs
     - DOMAIN, client-api.arkoselabs.com, PROXY
@@ -205,24 +199,15 @@ rules:
    # atlas-games
     - DOMAIN-SUFFIX, atlas-games.com, PROXY
 
-   # atmeta
-    - DOMAIN-SUFFIX, atmeta.com, PROXY
-
    # aviationa2z.com (@test)
     - DOMAIN-SUFFIX, aviationa2z.com, PROXY
 
   # b
-   # b-cdn.net
-    - DOMAIN-SUFFIX, b-cdn.net, PROXY
 
    # badoo
     - DOMAIN-SUFFIX, badoocdn.com, PROXY
     - DOMAIN-SUFFIX, badoo.com, PROXY
     - DOMAIN-SUFFIX, badoo.app, PROXY
-
-   # bandwagonhost
-    # - DOMAIN-KEYWORD, .64clouds, PROXY
-    - DOMAIN-SUFFIX, 64clouds.com, PROXY
 
    # bankaool
     - DOMAIN-SUFFIX, bankaool.com, PROXY
@@ -235,7 +220,6 @@ rules:
     - DOMAIN-SUFFIX, bsaber.com, PROXY
     - DOMAIN-SUFFIX, scoresaber.com, PROXY
     - DOMAIN-SUFFIX, skystudioapps.com, PROXY
-    - DOMAIN-SUFFIX, e-hentai.org, PROXY
 
    # beetalk
     # - DOMAIN-KEYWORD, .beetalk, PROXY
@@ -276,6 +260,9 @@ rules:
    # bisepinnovations
     - DOMAIN-SUFFIX, bisepinnovations.com, PROXY
 
+   # bitcointalk
+    - DOMAIN-SUFFIX, bitcointalk.org, PROXY
+
    # bitmain
     - DOMAIN-SUFFIX, bitmain.com, PROXY
 
@@ -315,6 +302,9 @@ rules:
     - DOMAIN-SUFFIX, bulbagarden.net, PROXY
     - DOMAIN-SUFFIX, bulbapedia.bulbagarden.net, PROXY
 
+   # bullish
+    - DOMAIN-SUFFIX, bullish.com, PROXY
+
    # buly
     - DOMAIN-SUFFIX, buly.kr, PROXY
 
@@ -331,14 +321,10 @@ rules:
    # candy.ai
     - DOMAIN-SUFFIX, candy.ai, PROXY
 
-   # canva
-    - DOMAIN-SUFFIX, canva.com, PROXY
-
    # canyonsdistrict.org
     - DOMAIN-SUFFIX, canyonsdistrict.org, PROXY
 
    # capcut
-    - DOMAIN-SUFFIX, capcut.com, PROXY
     - DOMAIN-SUFFIX, capcutapi.com, PROXY
 
    # cargurus
@@ -372,6 +358,9 @@ rules:
    # celebsunmasked
     - DOMAIN-SUFFIX, celebsunmasked.com, PROXY
 
+   # cerebras
+    - DOMAIN-SUFFIX, cloud.cerebras.ai, PROXY
+
    # character.ai
     - DOMAIN, beta.character.ai, PROXY
 
@@ -401,14 +390,8 @@ rules:
    # cipc.co.za
     - DOMAIN-SUFFIX, cipc.co.za, PROXY
 
-   # civitai
-    - DOMAIN-SUFFIX, civitai.com, PROXY
-
    # clash
     - DOMAIN-SUFFIX, clash.la, PROXY
-
-   # claudemcpcontent
-    - DOMAIN-SUFFIX, claudemcpcontent.com, PROXY
 
    # clemson university
     - DOMAIN-SUFFIX, clemson.edu, PROXY
@@ -455,21 +438,15 @@ rules:
     - DOMAIN, sessions.coinbase.com, PROXY
     - DOMAIN, static-assets.coinbase.com, PROXY
 
-   # coindesk
-    - DOMAIN-SUFFIX, coindesk.com, PROXY
-
    # coincodex
     - DOMAIN-SUFFIX, coincodex.com, PROXY
 
    # coingecko
-    - DOMAIN-SUFFIX, coingecko.com, PROXY
-
     - DOMAIN, assets.coingecko.com, PROXY
     - DOMAIN, static.coingecko.com, PROXY
 
    # coinmarketcap
     - DOMAIN-SUFFIX, coinwarz.com, PROXY
-    - DOMAIN-SUFFIX, coinmarketcap.com, PROXY
 
    # companiesmarketcap (@test)
     - DOMAIN-SUFFIX, companiesmarketcap.com, PROXY
@@ -480,7 +457,6 @@ rules:
     - DOMAIN, liberty.complio.com, PROXY
 
    # copilot.microsoft
-    - DOMAIN-SUFFIX, copilot.microsoft.com, PROXY
     - DOMAIN-SUFFIX, sydney.bing.com, PROXY
 
    # corehighered
@@ -489,14 +465,8 @@ rules:
    # corelogic
     - DOMAIN-SUFFIX, corelogic.com, PROXY
 
-   # coupang (@test)
-    - DOMAIN-SUFFIX, coupang.com, PROXY
-
    # coveredca.com (@!cn)
     - DOMAIN-SUFFIX, coveredca.com, PROXY
-
-   # coze
-    - DOMAIN-SUFFIX, coze.com, PROXY
 
    # crazypool
     - DOMAIN-SUFFIX, crazypool.org, PROXY
@@ -505,23 +475,14 @@ rules:
     - DOMAIN-SUFFIX, api.createporn.com, PROXY
     - DOMAIN-SUFFIX, imgpog.com, PROXY
 
-   # creditkarma
-    - DOMAIN-SUFFIX, creditkarma.com, PROXY
-
    # creditone bank
     - DOMAIN-SUFFIX, creditone.com, PROXY
     - DOMAIN-SUFFIX, creditonebank.com, PROXY
     - DOMAIN-SUFFIX, getcreditone.com, PROXY
 
-   # crockblock
-    - DOMAIN-SUFFIX, crocoblock.com, PROXY
-
    # crplay (@!cn)
     - DOMAIN-SUFFIX, crplay.tv, PROXY
     - DOMAIN-SUFFIX, crplaytv.com, PROXY
-
-   # cryptocompare
-    - DOMAIN-SUFFIX, cryptocompare.com, PROXY
 
    # cryptotools.net
     - DOMAIN-SUFFIX, cryptotools.net, PROXY
@@ -566,6 +527,9 @@ rules:
    # dailysports
     - DOMAIN-SUFFIX, dailysports.net, PROXY
 
+   # darpa
+    - DOMAIN-SUFFIX, darpa.mil, PROXY
+
    # datarova (@test)
     - DOMAIN-SUFFIX, datarova.com, PROXY
 
@@ -597,7 +561,6 @@ rules:
     # - DOMAIN-SUFFIX, cdn.registerdisney.go.com, PROXY
     # - DOMAIN-SUFFIX, d9.flashtalking.com, PROXY
     # - DOMAIN-SUFFIX, dssott.com.akamaized.net, PROXY
-    # - DOMAIN-SUFFIX, js-agent.newrelic.com, PROXY
     # - DOMAIN-SUFFIX, search-api-disney.bamgrid.com, PROXY
     # - DOMAIN-SUFFIX, starwave.com, PROXY
 
@@ -653,8 +616,8 @@ rules:
    # emol
     - DOMAIN-SUFFIX, emol.com, PROXY
 
-   # engadget
-    - DOMAIN-SUFFIX, engadget.com, PROXY
+   # endoo
+    - DOMAIN-SUFFIX, ebook.endao.co, PROXY
 
    # enterprise
     - DOMAIN-SUFFIX, enterprise.com, PROXY
@@ -687,9 +650,6 @@ rules:
 
    # ethermine
     - DOMAIN-SUFFIX, ethermine.org, PROXY
-
-   # etherscan
-    - DOMAIN-SUFFIX, etherscan.io, PROXY
 
    # ethwscan
     - DOMAIN-SUFFIX, ethwscan.com, PROXY
@@ -762,8 +722,11 @@ rules:
    # findladders
     - DOMAIN-SUFFIX, findladders.com, PROXY
 
+   # finet
+    - DOMAIN-SUFFIX, finet.hk, PROXY
+
    # firebase
-    - DOMAIN, firebase-settings.crashlytics.com, PROXY
+    # - DOMAIN, firebase-settings.crashlytics.com, PROXY
 
    # fiverr
     - DOMAIN-SUFFIX, fiverr.com, PROXY
@@ -808,6 +771,9 @@ rules:
 
    # fotor
     - DOMAIN-SUFFIX, fotor.com, PROXY
+
+   # four.meme
+    - DOMAIN-SUFFIX, four.meme, PROXY
 
    # freedesktop.timedate1
     - DOMAIN-SUFFIX, org.freedesktop.timedate1, PROXY
@@ -888,7 +854,7 @@ rules:
 
    # gob.cl
     - DOMAIN-SUFFIX, gob.cl, PROXY
-    # - DOMAIN-SUFFIX, donacionesley21440.gob.cl, PROXY
+    - DOMAIN-SUFFIX, donacionesley21440.gob.cl, PROXY
     # - DOMAIN-SUFFIX, dt.gob.cl, PROXY
     # - DOMAIN-SUFFIX, ine.gob.cl, PROXY
 
@@ -898,68 +864,23 @@ rules:
    # gomovie.sx
     - DOMAIN-SUFFIX, gomovie.sx, PROXY
 
-   # google_4(@!cn)
-    # close at (2026-12-31)
-
-    # All .and domains
-    # and (TLD application withdrawn by Google)
-
-    # All .chrome domains
-    - DOMAIN-KEYWORD, .chrome, PROXY
-
-    # All .dclk domains
-    - DOMAIN-KEYWORD, .dclk, PROXY
-
-    # All .gbiz domains
-    - DOMAIN-KEYWORD, .gbiz, PROXY
-
-    # All .gle domains
-    - DOMAIN-KEYWORD, .gle, PROXY
-
-    # All .gmail domains
-    - DOMAIN-KEYWORD, .gmail, PROXY
-
-    # All .goo domains
-    - DOMAIN-KEYWORD, .goo, PROXY
-
-    # All .goog domains
-    - DOMAIN-KEYWORD, .goog, PROXY
-
-    # All .google domains
-    - DOMAIN-KEYWORD, .google, PROXY
-
-    # All .guge domains
-    - DOMAIN-KEYWORD, .guge, PROXY
-
-    # All .hangout domains
-    - DOMAIN-KEYWORD, .hangout, PROXY
-
-    # All .nexus domains
-    - DOMAIN-KEYWORD, .nexus, PROXY
-
-    # All .谷歌 domains
-    - DOMAIN-KEYWORD, .xn--flw351e, PROXY
-
-    # All .グーグル domains
-    - DOMAIN-KEYWORD, .xn--qcka1pmc, PROXY
-
    # google_3 (@!cn)
     # gstatic.com
-    - DOMAIN-SUFFIX, www.gstatic.com, PROXY
+    # - DOMAIN-SUFFIX, www.gstatic.com, PROXY
 
-    # google-analytics.com (@!cn)
-    - DOMAIN-SUFFIX, google-analytics.com, PROXY
-    - DOMAIN-SUFFIX, www.google-analytics.com, PROXY
+    # google-analytics (@!cn)
+    # - DOMAIN-SUFFIX, google-analytics.com, PROXY
+    # - DOMAIN-SUFFIX, www.google-analytics.com, PROXY
 
     # googletagmanager.com (@!cn)
-    - DOMAIN-SUFFIX, googletagmanager.com, PROXY
-    - DOMAIN-SUFFIX, www.googletagmanager.com, PROXY
+    # - DOMAIN-SUFFIX, googletagmanager.com, PROXY
+    # - DOMAIN-SUFFIX, www.googletagmanager.com, PROXY
 
     # # googleadservices.com
     # - DOMAIN-SUFFIX, googleadservices.com, PROXY
 
     # googleapis.com
-    - DOMAIN-SUFFIX, fonts.googleapis.com, PROXY
+    # - DOMAIN-SUFFIX, fonts.googleapis.com, PROXY
 
    # google2 (@!cn)
     # under global mode, dl.google.com redirects to https://google.com/chrome
@@ -987,8 +908,6 @@ rules:
     # - DOMAIN-SUFFIX, alt4-mtalk.google.com, PROXY
     # - DOMAIN-SUFFIX, alt5-mtalk.google.com, PROXY
     # - DOMAIN-SUFFIX, alt6-mtalk.google.com, PROXY
-    # - DOMAIN-SUFFIX, alt7-mtalk.google.com, PROXY
-    # - DOMAIN-SUFFIX, alt8-mtalk.google.com, PROXY
     # - DOMAIN-SUFFIX, app-measurement.net, PROXY
     # - DOMAIN-SUFFIX, blog.google, PROXY
     # - DOMAIN-SUFFIX, capitalg.com, PROXY
@@ -1143,6 +1062,9 @@ rules:
    # gov.uk
     - DOMAIN-SUFFIX, gov.uk, PROXY
 
+   # gov.vn
+    - DOMAIN-SUFFIX, evisa.gov.vn, PROXY
+
    # gptstore.ai
     - DOMAIN-SUFFIX, gptstore.ai, PROXY
 
@@ -1155,6 +1077,10 @@ rules:
    # gtk.pw
     - DOMAIN-SUFFIX, gtk.pw, PROXY
 
+   # guildwars
+    - DOMAIN-SUFFIX, guildwars.com, PROXY
+    - DOMAIN-SUFFIX, guildwars2.com, PROXY
+
    # gumroad
     - DOMAIN-SUFFIX, gumroad.com, PROXY
 
@@ -1166,7 +1092,6 @@ rules:
     - DOMAIN-SUFFIX, hashrate.to, PROXY
 
    # hbomax (@!cn)
-    - DOMAIN-SUFFIX, h264.io, PROXY
     - DOMAIN-SUFFIX, prd.api.max.com, PROXY
     - DOMAIN-SUFFIX, warnermediacdn.com, PROXY
 
@@ -1211,9 +1136,6 @@ rules:
    # honeytoon
     - DOMAIN-SUFFIX, honeytoon.com, PROXY
 
-   # hongxingyunmovie.vip (@!cn)
-    - DOMAIN-SUFFIX, hongxingyunmovie.vip, PROXY
-
    # hostinger
     - DOMAIN-SUFFIX, hostinger.com, PROXY
     - DOMAIN-SUFFIX, hpanel.hostinger.com, PROXY
@@ -1222,11 +1144,11 @@ rules:
    # hotjar
     - DOMAIN-SUFFIX, hotjar.com, PROXY
 
-   # hotstar.com (@!cn)
-    - DOMAIN-SUFFIX, hotstar.com, PROXY
-
    # howtogeek
     - DOMAIN-SUFFIX, howtogeek.com, PROXY
+
+   # huangguo
+    - DOMAIN-SUFFIX, huangguo.com, PROXY
 
    # huaren
     - DOMAIN-SUFFIX, huaren.us, PROXY
@@ -1261,7 +1183,6 @@ rules:
     - DOMAIN-SUFFIX, ideogram.ai, PROXY
 
    # ign
-    - DOMAIN-SUFFIX, ign.com, PROXY
     - DOMAIN-SUFFIX, ignimgs.com, PROXY
 
     - DOMAIN, assets1.ignimgs.com, PROXY
@@ -1294,23 +1215,14 @@ rules:
    # indiatoday.in
     - DOMAIN-SUFFIX, indiatoday.in, PROXY
 
-   # interactivebrokers.com.hk
-    - DOMAIN-SUFFIX, interactivebrokers.com.hk, PROXY
-
    # intermixonline
     - DOMAIN-SUFFIX, intermixonline.com, PROXY
-
-   # intuit
-    - DOMAIN-SUFFIX, intuit.com, PROXY
 
    # invideo.io
     - DOMAIN-SUFFIX, invideo.io, PROXY
 
    # ipdeep
     - DOMAIN-SUFFIX, ipdeep.com, PROXY
-
-   # ipinfo
-    - DOMAIN-SUFFIX, ipinfo.io, PROXY
 
    # irishgenealogy
     - DOMAIN-SUFFIX, irishgenealogy.ie, PROXY
@@ -1343,22 +1255,16 @@ rules:
     - DOMAIN-SUFFIX, pipecdn.vip, PROXY
 
   # j
-   # jkforum.net (@!cn)
-    # keep until: 2025-09-01
-
-    # - DOMAIN-SUFFIX, jkforum.net, PROXY
-    # - DOMAIN-SUFFIX, mymypic.net, PROXY
-    # - DOMAIN-SUFFIX, mymyads.net, PROXY
-    # - DOMAIN-SUFFIX, mymyuc.net, PROXY
+   # jobsdb @test
+    - DOMAIN-SUFFIX, hk.jobsdb.com, PROXY
 
    # jordandistrict.org
     - DOMAIN-SUFFIX, jordandistrict.org, PROXY
     - DOMAIN-SUFFIX, employment.jordandistrict.org, PROXY
 
-   # jotform (@!cn)
-    # keep until: 2025-09-01
-
-    # - DOMAIN-SUFFIX, jotform.com, PROXY
+   # jotform
+    - DOMAIN-SUFFIX, form.jotform.com, PROXY
+    - DOMAIN-SUFFIX, formjotform.com, PROXY
 
    # jupas (@!cn)
     - DOMAIN-SUFFIX, jupas.com.hk, PROXY
@@ -1382,7 +1288,6 @@ rules:
     - DOMAIN-SUFFIX, kalshi.com, PROXY
 
    # kapwing (@!cn)
-    # - DOMAIN-SUFFIX, amplitude.com, PROXY
     - DOMAIN-SUFFIX, kapwing.com, PROXY
 
     - DOMAIN, cdn-useast1.kapwing.com, PROXY
@@ -1458,9 +1363,6 @@ rules:
    # liberty.edu
     - DOMAIN-SUFFIX, liberty.edu, PROXY
 
-   # libgen.rs
-    - DOMAIN-SUFFIX, libgen.rs, PROXY
-
    # libkey
     - DOMAIN-SUFFIX, libkey.io, PROXY
 
@@ -1474,10 +1376,8 @@ rules:
     - DOMAIN-SUFFIX, lifemission.church, PROXY
 
    # line
-    - DOMAIN-SUFFIX, line-apps.com, PROXY
     # - DOMAIN-SUFFIX, line-scdn.net, PROXY
     - DOMAIN-SUFFIX, tlanyan.me, PROXY
-    - DOMAIN-SUFFIX, naver.jp, PROXY
 
    # linkedin
     - DOMAIN, lnkd.demdex.net, PROXY
@@ -1522,9 +1422,6 @@ rules:
     - DOMAIN-SUFFIX, luxor.tech, PROXY
 
   # m
-   # ma.ne
-    - DOMAIN-SUFFIX, hu.ma.ne, PROXY
-
    # magic
     - DOMAIN-SUFFIX, wizards.com, PROXY
     - DOMAIN-SUFFIX, mtgarena.com, PROXY
@@ -1537,9 +1434,8 @@ rules:
     - DOMAIN-SUFFIX, makeuseof.com, PROXY
     - DOMAIN-SUFFIX, makeuseofimages.com, PROXY
 
-   # manus
-    - DOMAIN-SUFFIX, manus.im, PROXY
-    - DOMAIN-SUFFIX, manuscdn.com, PROXY
+   # masslive
+    - DOMAIN-SUFFIX, masslive.com, PROXY
 
    # matrix.one
     - DOMAIN-SUFFIX, matrix.one, PROXY
@@ -1560,6 +1456,9 @@ rules:
 
     - DOMAIN-SUFFIX, memberpress.com, PROXY
 
+   # meshy
+    - DOMAIN-SUFFIX, meshy.ai, PROXY
+
    # metacareers
     - DOMAIN-SUFFIX, metacareers.com, PROXY
 
@@ -1571,73 +1470,8 @@ rules:
     - DOMAIN-SUFFIX, mgstage.com, PROXY
 
    # microsoft
-    # (close at 2026-12-31)
-    # All .microsoft domains
-    - DOMAIN-KEYWORD, .microsoft, PROXY
-
-    # All .hotmail domains
-    - DOMAIN-KEYWORD, .hotmail, PROXY
-
-    # All .office domains
-    - DOMAIN-KEYWORD, .office, PROXY
-
-    # All .skype domains
-    - DOMAIN-KEYWORD, .skype, PROXY
-
-    # All .windows domains
-    - DOMAIN-KEYWORD, .windows, PROXY
-
     # microsoft 365
     - DOMAIN-SUFFIX, clipchamp.com, PROXY
-
-    # Others, outlook, teams (@!cn)
-    # - DOMAIN-SUFFIX, cdn.office.net, PROXY
-    # - DOMAIN-SUFFIX, mp.microsoft.com, PROXY
-    # - DOMAIN-SUFFIX, presence.teams.live.com, PROXY
-    # - DOMAIN-SUFFIX, teams.events.data.microsoft.com, PROXY
-    # - DOMAIN-SUFFIX, teams.live.com, PROXY
-    # - DOMAIN-SUFFIX, teams.microsoft.com, PROXY
-
-    # windows initial setup download
-    - DOMAIN-SUFFIX, tlu.dl.delivery.mp.microsoft.com, PROXY
-
-    # AS8075 - Microsoft Corporation
-
-    # - DOMAIN-KEYWORD, .onedrive, PROXY
-    # - DOMAIN-SUFFIX, aadrm.com, PROXY
-    # - DOMAIN-SUFFIX, acompli.com, PROXY
-    # - DOMAIN-SUFFIX, acompli.net, PROXY
-    # - DOMAIN-SUFFIX, assets-yammer.com, PROXY
-    # - DOMAIN-SUFFIX, azurerms.com, PROXY
-    # - DOMAIN-SUFFIX, edgesuite.net, PROXY
-    # - DOMAIN-SUFFIX, lync.com, PROXY
-    # - DOMAIN-SUFFIX, mobile.pipe.aria.microsoft.com, PROXY
-    # - DOMAIN-SUFFIX, msappproxy.net, PROXY
-    # - DOMAIN-SUFFIX, msauthimages.net, PROXY
-    # - DOMAIN-SUFFIX, msftauthimages.net, PROXY
-    # - DOMAIN-SUFFIX, msftconnecttest.com, PROXY
-    # - DOMAIN-SUFFIX, msftidentity.com, PROXY
-    # - DOMAIN-SUFFIX, msidentity.com, PROXY
-    # - DOMAIN-SUFFIX, mstea.ms, PROXY
-    # - DOMAIN-SUFFIX, oaspapps.com, PROXY
-    # - DOMAIN-SUFFIX, odc.officeapps.live.com, PROXY
-    # - DOMAIN-SUFFIX, officeppe.net, PROXY
-    # - DOMAIN-SUFFIX, outlookmobile.com, PROXY
-    # - DOMAIN-SUFFIX, phonefactor.net, PROXY
-    # - DOMAIN-SUFFIX, photos.live.com, PROXY
-    # - DOMAIN-SUFFIX, skyapi.live.net, PROXY
-    # - DOMAIN-SUFFIX, skydrive.wns.windows.com, PROXY
-    # - DOMAIN-SUFFIX, skypeforbusiness.com, PROXY
-    # - DOMAIN-SUFFIX, spoprod-a.akamaihd.net, PROXY
-    # - DOMAIN-SUFFIX, sway-extensions.com, PROXY
-    # - DOMAIN-SUFFIX, uservoice.com, PROXY
-    # - DOMAIN-SUFFIX, vortex.data.microsoft.com, PROXY
-    # - DOMAIN-SUFFIX, windows-ppe.net, PROXY
-    # - DOMAIN-SUFFIX, wunderlist.com, PROXY
-    # - DOMAIN-SUFFIX, yammerusercontent.com, PROXY
-
-    # - DOMAIN-SUFFIX, images-eds-ssl.xboxlive.com, PROXY
-    # - DOMAIN-SUFFIX, storeedgefd.dsx.mp.microsoft.com, PROXY
 
    # mintmobile
     - DOMAIN-SUFFIX, mintmobile.com, PROXY
@@ -1686,6 +1520,9 @@ rules:
     # - DOMAIN-SUFFIX, news.hk.msn.com, PROXY
     # - DOMAIN-SUFFIX, news.msn.com.tw, PROXY
 
+   # mtgsalvation @test
+    - DOMAIN-SUFFIX, mtgsalvation.com, PROXY
+
    # mujeresconpoder (@!cn)
     - DOMAIN-SUFFIX, acceso.mujeresconpoder.com, PROXY
 
@@ -1724,6 +1561,10 @@ rules:
     - DOMAIN, dm-assets.navyfederal.org, PROXY
     - DOMAIN, liveengage.navyfederal.org, PROXY
     - DOMAIN, navyfederalcu.tt.omtrdc.net, PROXY
+
+   # ne
+    # ma.ne
+    - DOMAIN-SUFFIX, hu.ma.ne, PROXY
 
    # nelnet
     - DOMAIN, secure.nelnet.com, PROXY
@@ -1769,9 +1610,6 @@ rules:
    # note
     - DOMAIN-SUFFIX, note.com, PROXY
 
-   # notepad++
-    - DOMAIN-SUFFIX, notepad-plus-plus.org, PROXY
-
    # noviosfalabella (deprecated)
     - DOMAIN-SUFFIX, noviosfalabella.com, PROXY
 
@@ -1793,6 +1631,9 @@ rules:
     - DOMAIN, graph.oculus.com, PROXY
     - DOMAIN, oculus.fbthirdpartypixel.com, PROXY
 
+   # ok-john
+    - DOMAIN-SUFFIX, ok-john.us, PROXY
+
    # okcoin
     - DOMAIN-SUFFIX, okcoin.com, PROXY
 
@@ -1802,8 +1643,6 @@ rules:
     - DOMAIN-SUFFIX, okcupid.com, PROXY
 
    # okx
-    - DOMAIN-SUFFIX, okx.com, PROXY
-
     - DOMAIN, static.okx.com, PROXY
 
    # oldmapsonline.org (@!cn)
@@ -1836,20 +1675,14 @@ rules:
    # onlineaccount.net
     - DOMAIN-SUFFIX, onlineaccount.net, PROXY
 
-   # onlyfans
-    - DOMAIN-SUFFIX, onlyfans.com, PROXY
-
    # openai
     - DOMAIN, tcr9i.chat.openai.com, PROXY
 
-   # openart.ai
-    - DOMAIN-SUFFIX, openart.ai, PROXY
+   # openheart.hk (test)
+    - DOMAIN-SUFFIX, openheart.hk, PROXY
 
    # openinventionnetwork
     - DOMAIN-SUFFIX, openinventionnetwork.com, PROXY
-
-   # opensea
-    - DOMAIN-SUFFIX, opensea.io, PROXY
 
    # optimizely
     - DOMAIN-SUFFIX, optimizely.com, PROXY
@@ -1891,7 +1724,6 @@ rules:
    # paramount plus (@!cn)
     # - DOMAIN-SUFFIX, pplusstatic.com, PROXY
 
-    - DOMAIN-SUFFIX, cbsi.live.ott.irdeto.com, PROXY
     - DOMAIN-SUFFIX, cws.conviva.com, PROXY
     - DOMAIN-SUFFIX, js.appboycdn.com, PROXY
     - DOMAIN-SUFFIX, paramountplus.qflm.net, PROXY
@@ -1900,6 +1732,9 @@ rules:
    # patreon
     - DOMAIN, c15.patreon.com, PROXY
     - DOMAIN, c5.patreon.com, PROXY
+
+   # paxos
+    - DOMAIN-SUFFIX, paxos.com, PROXY
 
    # pay1040
     - DOMAIN-SUFFIX, pay1040.com, PROXY
@@ -1915,6 +1750,10 @@ rules:
 
    # pbskids.org
     - DOMAIN-SUFFIX, pbskids.org, PROXY
+
+   # pcfactory
+    - DOMAIN-SUFFIX, pcfactory.cl, PROXY
+    - DOMAIN-SUFFIX, pcfactoryusa.com, PROXY
 
    # pcgamesn
     - DOMAIN-SUFFIX, pcgamesn.com, PROXY
@@ -1956,6 +1795,9 @@ rules:
     - DOMAIN-SUFFIX, analytics.placer.ai, PROXY
     - DOMAIN-SUFFIX, placer.ai, PROXY
 
+   # pluto tv
+    - DOMAIN-SUFFIX, plutostatic.tv, PROXY
+
    # pmpmanage
     - DOMAIN-SUFFIX, pmpmanage.com, PROXY
     - DOMAIN-SUFFIX, pmprollc.com, PROXY
@@ -1986,11 +1828,20 @@ rules:
    # powerpackelements
     - DOMAIN-SUFFIX, powerpackelements.com, PROXY
 
+   # pprune
+    - DOMAIN-SUFFIX, pprune.org, PROXY
+
    # previred
     - DOMAIN-SUFFIX, previred.com, PROXY
 
+   # printables
+    - DOMAIN-SUFFIX, printables.com, PROXY
+
    # printmailsystems (deprecated)
     - DOMAIN-SUFFIX, printmailsystems.com, PROXY
+
+   # prittsfuneralhome
+    - DOMAIN-SUFFIX, prittsfuneralhome.com, PROXY
 
    # promeai.pro (@!cn)
     - DOMAIN-SUFFIX, promeai.pro, PROXY
@@ -2027,7 +1878,6 @@ rules:
    # quantfury
     - DOMAIN-SUFFIX, quantfury.com, PROXY
     - DOMAIN-SUFFIX, trdngbcknd.com, PROXY
-    - DOMAIN-SUFFIX, appsflyersdk.com, PROXY
 
    # quantummetric
     - DOMAIN-SUFFIX, quantummetric.com, PROXY
@@ -2042,10 +1892,6 @@ rules:
 
     - DOMAIN, dev.visualwebsiteoptimizer.com, PROXY
 
-   # raspberrypi.org
-    - DOMAIN-SUFFIX, raspberrypi.org, PROXY
-    - DOMAIN-SUFFIX, raspbian.org, PROXY
-
    # rbfcu
     - DOMAIN-SUFFIX, rbfcu.org, PROXY
 
@@ -2059,7 +1905,7 @@ rules:
     - DOMAIN-SUFFIX, reelshort.com, PROXY
 
    # recaptcha
-    - DOMAIN-SUFFIX, recaptcha.net, PROXY
+    # - DOMAIN-SUFFIX, recaptcha.net, PROXY
 
    # remove.bg
     - DOMAIN-SUFFIX, remove.bg, PROXY
@@ -2067,11 +1913,11 @@ rules:
    # rexresearch1
     - DOMAIN-SUFFIX, rexresearch1.com, PROXY
 
+   # rfi
+    - DOMAIN-SUFFIX, rfi.fr, PROXY
+
    # rm
     - DOMAIN-SUFFIX, Ib.assessor.rm.com, PROXY
-
-   # roblox
-    - DOMAIN-SUFFIX, roblox.com, PROXY
 
    # roboflow
     - DOMAIN-SUFFIX, roboflow.com, PROXY
@@ -2110,6 +1956,9 @@ rules:
    # schema
     - DOMAIN-SUFFIX, schema.org, PROXY
 
+   # schoology
+    - DOMAIN-SUFFIX, schoology.com, PROXY
+
    # screenrant
     - DOMAIN-SUFFIX, screenrant.com, PROXY
 
@@ -2118,6 +1967,9 @@ rules:
     - DOMAIN-SUFFIX, scribdassets.com, PROXY
 
     - DOMAIN, wa.scribd.com, PROXY
+
+   # scryfall
+    - DOMAIN-SUFFIX, scryfall.com, PROXY
 
    # sedl.org
     - DOMAIN-SUFFIX, sedl.org, PROXY
@@ -2130,6 +1982,9 @@ rules:
 
    # shadowfly
     - DOMAIN-SUFFIX, shadowfly.org, PROXY
+
+   # shadowrocket
+    - DOMAIN-SUFFIX, shadowrocket.id, PROXY
 
    # shaneco
     - DOMAIN-SUFFIX, shaneco.com, PROXY
@@ -2208,6 +2063,9 @@ rules:
 
    # squarespace (@!cn)
     - DOMAIN-SUFFIX, squarespace.com, PROXY
+
+   # standwithjensen
+    - DOMAIN-SUFFIX, standwithjensen.com, PROXY
 
    # starford
     - DOMAIN-SUFFIX, starford.com, PROXY
@@ -2311,8 +2169,6 @@ rules:
     - DOMAIN-SUFFIX, temu.com, PROXY
 
    # tenor
-    - DOMAIN-SUFFIX, tenor.com, PROXY
-
     - DOMAIN, media.tenor.com, PROXY
 
    # terafab
@@ -2374,9 +2230,6 @@ rules:
    # thirdiron
     - DOMAIN-SUFFIX, thirdiron.com, PROXY
 
-   # threads
-    - DOMAIN-SUFFIX, threads.net, PROXY
-
    # threatconnect
     - DOMAIN-SUFFIX, threatconnect.com, PROXY
 
@@ -2395,9 +2248,6 @@ rules:
     - DOMAIN-SUFFIX, tibetoffice.org, PROXY
     - DOMAIN-SUFFIX, tibetoffice.com.au, PROXY
 
-   # tidal
-    - DOMAIN-SUFFIX, tidal.com, PROXY
-
    # tiktok (@!cn)
     - DOMAIN-SUFFIX, appsflyer.com, PROXY
     - DOMAIN-SUFFIX, bytegecko-i18n.com, PROXY
@@ -2409,10 +2259,9 @@ rules:
     # (@!cn)
     - DOMAIN-KEYWORD, -att.com, PROXY
     - DOMAIN-KEYWORD, -tiktokcdn-com, PROXY
-    - DOMAIN-SUFFIX, app-analytics-services-att.com, PROXY
-    - DOMAIN-SUFFIX, app-analytics-services.com, PROXY
+    # - DOMAIN-SUFFIX, app-analytics-services-att.com, PROXY
+    # - DOMAIN-SUFFIX, app-analytics-services.com, PROXY
     - DOMAIN-SUFFIX, starling.tiktokv.eu, PROXY
-    - DOMAIN-SUFFIX, tiktokcdn-eu.com, PROXY
     - DOMAIN-SUFFIX, tokopediax.com, PROXY
 
     # - USER-AGENT, TikTok*, PROXY
@@ -2435,9 +2284,6 @@ rules:
    # todoist
     - DOMAIN-SUFFIX, todoist.com, PROXY
     - DOMAIN, todoist.b-cdn.net, PROXY
-
-   # tokyo-hot
-    - DOMAIN-SUFFIX, tokyo-hot.com, PROXY
 
     - DOMAIN, my.cdn.tokyo-hot.com, PROXY
 
@@ -2487,9 +2333,6 @@ rules:
    # tron.network
     - DOMAIN-SUFFIX, developers.tron.network, PROXY
 
-   # trustwallet
-    - DOMAIN-SUFFIX, trustwallet.com, PROXY
-
    # tunein
     # - DOMAIN-SUFFIX, tunein.com, PROXY
 
@@ -2513,6 +2356,10 @@ rules:
    # tvlicensing.co.uk
     - DOMAIN-SUFFIX, tvlicensing.co.uk, PROXY
 
+   # tw
+    # fbs.com.tw
+    - DOMAIN-SUFFIX, fbs.com.tw, PROXY
+
    # tw.tomonews.ne
     - DOMAIN-SUFFIX, tw.tomonews.net, PROXY
 
@@ -2521,6 +2368,9 @@ rules:
 
    # twitonmsn
     - DOMAIN-SUFFIX, twitonmsn.com, PROXY
+
+   # twstalker
+    - DOMAIN-SUFFIX, w.twstalker.com, PROXY
 
    # tymebank.co.za
     - DOMAIN-SUFFIX, tymebank.co.za, PROXY
@@ -2548,8 +2398,15 @@ rules:
    # updraftplus
     - DOMAIN-SUFFIX, updraftplus.com, PROXY
 
+   # us
+    # ma
+    - DOMAIN-SUFFIX, ma.us, PROXY
+
    # userbenchmark
     - DOMAIN-SUFFIX, userbenchmark.com, PROXY
+
+   # usphonebook
+    - DOMAIN-SUFFIX, usphonebook.com, PROXY
 
    # usvisascheduling (@test)
     - DOMAIN-SUFFIX, usvisascheduling.com, PROXY
@@ -2561,9 +2418,6 @@ rules:
     - DOMAIN-SUFFIX, uwf.edu, PROXY
 
   # v
-   # v2fly.org
-    - DOMAIN-SUFFIX, v2fly.org, PROXY
-
    # vantagemarkets
     - DOMAIN-SUFFIX, vantagemarkets.com, PROXY
 
@@ -2606,15 +2460,17 @@ rules:
    # volumio
     - DOMAIN-SUFFIX, volumio.com, PROXY
 
-   # vpnmentor
-    - DOMAIN-SUFFIX, vpnmentor.com, PROXY
-
   # w
    # wakenbakery
     - DOMAIN-SUFFIX, wakenbakery.net, PROXY
 
    # wallmama
     - DOMAIN-SUFFIX, wallmama.com, PROXY
+
+   # warframe
+    - DOMAIN-SUFFIX, warframestat.us, PROXY
+    - DOMAIN-SUFFIX, warframe.com, PROXY
+    - DOMAIN-SUFFIX, warframe-foundry.app, PROXY
 
    # washoecountylibrary.us
     - DOMAIN-SUFFIX, washoecountylibrary.us, PROXY
@@ -2638,6 +2494,9 @@ rules:
    # webassign.net
     - DOMAIN-SUFFIX, webassign.net, PROXY
 
+   # weebly
+    - DOMAIN-SUFFIX, weebly.com, PROXY
+
    # wenxuecity
     - DOMAIN-SUFFIX, wenxuecity.com, PROXY
 
@@ -2653,20 +2512,17 @@ rules:
    # whatsapp
     # - DOMAIN-KEYWORD, .whatsapp, PROXY
 
-   # whoer.net
-    - DOMAIN-SUFFIX, whoer.net, PROXY
-
    # whosampled
     - DOMAIN-SUFFIX, whosampled.com, PROXY
 
    # winscp.net
     - DOMAIN-SUFFIX, cdn.winscp.net, PROXY
 
-   # wise (@test)
-    - DOMAIN-SUFFIX, wise.com, PROXY
-
    # wisconsinregisteredagent.net
     - DOMAIN-SUFFIX, wisconsinregisteredagent.net, PROXY
+
+   # workos
+    - DOMAIN-SUFFIX, workos.com, PROXY
 
    # workspace(@!cn)
     - DOMAIN-SUFFIX, workspace.com, PROXY
@@ -2686,7 +2542,7 @@ rules:
    # worldwidephotowalk
     - DOMAIN-SUFFIX, worldwidephotowalk.com, PROXY
 
-   # wowhead.com (@!cn)
+   # wowhead(@!cn)
     - DOMAIN-SUFFIX, wowhead.com, PROXY
 
    # wsimg
@@ -2697,7 +2553,6 @@ rules:
    # xbox
     - DOMAIN-SUFFIX, xboxab.net, PROXY
     - DOMAIN-SUFFIX, xboxservice.com, PROXY
-    - DOMAIN-SUFFIX, gamepass.com, PROXY
 
    # xhpro
     - DOMAIN-SUFFIX, xhpro.live, PROXY
@@ -2710,16 +2565,12 @@ rules:
 
   # y
    # yandex
-    - DOMAIN-SUFFIX, yandex.com, PROXY
     - DOMAIN-SUFFIX, yandex.disk, PROXY
-    - DOMAIN-SUFFIX, yandex.ru, PROXY
 
     - DOMAIN, disk.yandex.ru, PROXY
     - DOMAIN, frontend.vh.yandex.ru, PROXY
 
    # yahoo
-    # - DOMAIN-KEYWORD, .yahoo, PROXY
-
     # - DOMAIN-SUFFIX, blogs.yahoo.co.jp, PROXY
     # - DOMAIN-SUFFIX, buy.yahoo.com.tw, PROXY
     # - DOMAIN-SUFFIX, duckduckgo-owned-server.yahoo.net, PROXY
@@ -2772,8 +2623,8 @@ rules:
     - DOMAIN-SUFFIX, yts.mx, PROXY
 
   # z
-   # z-lib.io
-    - DOMAIN-SUFFIX, z-lib.io, PROXY
+   # z-lib
+    - DOMAIN-SUFFIX, z-lib.co, PROXY
 
    # zillow (@!cn)
     - DOMAIN-SUFFIX, zillow.com, PROXY
