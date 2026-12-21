@@ -849,15 +849,19 @@ payload:
    # gomovie.sx
     - '+.gomovie.sx'
 
-   # google_3 (@!cn)
-    # gstatic.com
-    # - '+.www.gstatic.com'
+   # google
+    # about.google
+    - '+.about.google'
 
-    # google-analytics (@!cn)
+    # app-analytics-services
+    # - '+.app-analytics-services-att.com'
+    # - '+.app-analytics-services.com'
+
+    # google-analytics
     # - '+.google-analytics.com'
     # - '+.www.google-analytics.com'
 
-    # googletagmanager.com (@!cn)
+    # googletagmanager
     # - '+.googletagmanager.com'
     # - '+.www.googletagmanager.com'
 
@@ -867,12 +871,11 @@ payload:
     # googleapis.com
     # - '+.fonts.googleapis.com'
 
-   # google2 (@!cn)
-    # under global mode, dl.google.com redirects to https://google.com/chrome
-    # under rule mode, dl.google.com redirects to a 404 page
-    # - 'dl.google.com'
+    # gstatic.com
+    - '+.www.gstatic.com'
 
-   # google_1
+
+    # history
     # google store
     # - '+.store.google.com'
 
@@ -952,8 +955,11 @@ payload:
 
     # - 'youtubei.googleapis.com'
 
-   # google_0
-    # Others, google
+    # under global mode, dl.google.com redirects to https://google.com/chrome
+    # under rule mode, dl.google.com redirects to a 404 page
+    # - 'dl.google.com'
+
+    # Others
     # - '+.c.android.clients.google.com'
     # - '+.cache.pack.google.com'
     # - '+.clickserve.dartsearch.net'
@@ -973,7 +979,6 @@ payload:
     # - '+.update.googleapis.com'
     # - '+.www-google-analytics.l.google.com'
     # - '+.www-googletagmanager.l.google.com'
-    # - '+.gstatic.com'
     # - 'dl.google.com'
     # - 'mtalk.google.com'
 
@@ -1889,9 +1894,6 @@ payload:
    # reelshort
     - '+.reelshort.com'
 
-   # recaptcha
-    # - '+.recaptcha.net'
-
    # remove.bg
     - '+.remove.bg'
 
@@ -2244,8 +2246,6 @@ payload:
     # (@!cn)
     # - DOMAIN-KEYWORD, -att.com, PROXY
     # - DOMAIN-KEYWORD, -tiktokcdn-com, PROXY
-    # - '+.app-analytics-services-att.com'
-    # - '+.app-analytics-services.com'
     - '+.starling.tiktokv.eu'
     - '+.tokopediax.com'
 

@@ -72,7 +72,7 @@ external-controller: 127.0.0.1:9090
 # Authenticate by spedifying HTTP header `Authorization: Bearer ${secret}`
 # ALWAYS set a secret if RESTful API is listening on 0.0.0.0
 # secret: "your_secret" # warning: !important, change it to your secret (prevent merlinclash being used by WAN users)
-secret: "NZzExMb3aXRaPrZLcwnejW1fF6Ww5dFD" # WARNING: every time when this file is applied, a password is needed to be changed. (!important)
+secret: ">suTK8FbAnBU24yiGow0Q.p*K=8P%81^" # WARNING: every time when this file is applied, a password is needed to be changed. (!important)
 
 # Outbound interface name
 # interface-name: en0 # might be en1
@@ -819,6 +819,8 @@ proxies:
 
   # add your own server configuration here
 
+
+
 proxy-groups:
   - name: 🎯 General Mode (总模式)
     type: select
@@ -1090,6 +1092,9 @@ rules:
   # Meta 的 xtls-* 流控实际上与 Xray-core 中的 xtls-*-udp443 等效, 如需拦截 443 端口的 UDP 流量, 请使用逻辑规则: AND,((NETWORK,UDP),(DST-PORT,443)),REJECT
     # 屏蔽 QUIC / HTTP3 流量, 防 UDP 穿透真实 IP
     # - AND, ((NETWORK,UDP), (DST-PORT,443)), REJECT
+ 
+ # special: key domains that keep google work
+
 
  # Ads (domain-list-community)
   # #
