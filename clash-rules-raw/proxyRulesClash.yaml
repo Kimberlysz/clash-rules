@@ -864,15 +864,19 @@ rules:
    # gomovie.sx
     - DOMAIN-SUFFIX, gomovie.sx, PROXY
 
-   # google_3 (@!cn)
-    # gstatic.com
-    # - DOMAIN-SUFFIX, www.gstatic.com, PROXY
+   # google
+    # about.google
+    - DOMAIN-SUFFIX, about.google, PROXY
 
-    # google-analytics (@!cn)
+    # app-analytics-services
+    # - DOMAIN-SUFFIX, app-analytics-services-att.com, PROXY
+    # - DOMAIN-SUFFIX, app-analytics-services.com, PROXY
+
+    # google-analytics
     # - DOMAIN-SUFFIX, google-analytics.com, PROXY
     # - DOMAIN-SUFFIX, www.google-analytics.com, PROXY
 
-    # googletagmanager.com (@!cn)
+    # googletagmanager
     # - DOMAIN-SUFFIX, googletagmanager.com, PROXY
     # - DOMAIN-SUFFIX, www.googletagmanager.com, PROXY
 
@@ -882,12 +886,11 @@ rules:
     # googleapis.com
     # - DOMAIN-SUFFIX, fonts.googleapis.com, PROXY
 
-   # google2 (@!cn)
-    # under global mode, dl.google.com redirects to https://google.com/chrome
-    # under rule mode, dl.google.com redirects to a 404 page
-    # - DOMAIN, dl.google.com, PROXY
+    # gstatic.com
+    - DOMAIN-SUFFIX, www.gstatic.com, PROXY
 
-   # google_1
+
+    # history
     # google store
     # - DOMAIN-SUFFIX, store.google.com, PROXY
 
@@ -967,8 +970,11 @@ rules:
 
     # - DOMAIN, youtubei.googleapis.com, PROXY
 
-   # google_0
-    # Others, google
+    # under global mode, dl.google.com redirects to https://google.com/chrome
+    # under rule mode, dl.google.com redirects to a 404 page
+    # - DOMAIN, dl.google.com, PROXY
+
+    # Others
     # - DOMAIN-SUFFIX, c.android.clients.google.com, PROXY
     # - DOMAIN-SUFFIX, cache.pack.google.com, PROXY
     # - DOMAIN-SUFFIX, clickserve.dartsearch.net, PROXY
@@ -988,7 +994,6 @@ rules:
     # - DOMAIN-SUFFIX, update.googleapis.com, PROXY
     # - DOMAIN-SUFFIX, www-google-analytics.l.google.com, PROXY
     # - DOMAIN-SUFFIX, www-googletagmanager.l.google.com, PROXY
-    # - DOMAIN-SUFFIX, gstatic.com, PROXY
     # - DOMAIN, dl.google.com, PROXY
     # - DOMAIN, mtalk.google.com, PROXY
 
@@ -1904,9 +1909,6 @@ rules:
    # reelshort
     - DOMAIN-SUFFIX, reelshort.com, PROXY
 
-   # recaptcha
-    # - DOMAIN-SUFFIX, recaptcha.net, PROXY
-
    # remove.bg
     - DOMAIN-SUFFIX, remove.bg, PROXY
 
@@ -2259,8 +2261,6 @@ rules:
     # (@!cn)
     - DOMAIN-KEYWORD, -att.com, PROXY
     - DOMAIN-KEYWORD, -tiktokcdn-com, PROXY
-    # - DOMAIN-SUFFIX, app-analytics-services-att.com, PROXY
-    # - DOMAIN-SUFFIX, app-analytics-services.com, PROXY
     - DOMAIN-SUFFIX, starling.tiktokv.eu, PROXY
     - DOMAIN-SUFFIX, tokopediax.com, PROXY
 
